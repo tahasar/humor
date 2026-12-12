@@ -216,6 +216,7 @@ Read the full rules in [`references/cultures/README.md`](references/cultures/REA
 |---|---|
 | [`SKILL.md`](SKILL.md) | Core skill, language-neutral |
 | [`LICENSE`](LICENSE) | MIT license |
+| [`.github/ISSUE_TEMPLATE/lesson.yml`](.github/ISSUE_TEMPLATE/lesson.yml) | Form for sending a learned lesson back to this repo |
 | [`learned.template.md`](learned.template.md) | Starting point for `learned.md`, where the skill saves lessons from your feedback |
 | [`assets/`](assets/) | Animated cover and the How it works diagram |
 | [`references/locales/`](references/locales/) | Language packs: [`en`](references/locales/en.md), [`tr`](references/locales/tr.md), [`_template`](references/locales/_template.md) |

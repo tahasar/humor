@@ -1,0 +1,28 @@
+name: Lesson
+description: Share a lesson the skill learned from feedback
+title: "Lesson: "
+labels: ["lesson"]
+body:
+  - type: textarea
+    id: lesson
+    attributes:
+      label: The lesson
+      description: One or two lines, generic and reusable. How jokes work, not one person's taste.
+      placeholder: Endings with a real, concrete detail land; endings that explain the joke don't.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What showed it
+      description: The feedback that taught it (ratings, reactions, rewrites). No names or private details.
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: A made-up joke before and after the lesson.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: en, tr, ...

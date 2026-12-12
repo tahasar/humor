@@ -148,4 +148,7 @@ One or two lines per lesson. Generic and reusable. No names, private details or 
 
 **Don't announce every save.** One short line is enough ("Noted: shorter punchlines."), or nothing at all if the user is busy.
 
-**Share good lessons.** If a lesson keeps proving true and isn't personal taste, suggest the user contribute it to the skill's repository as a pull request.
+**Offer to send good lessons upstream.** When a lesson has held up at least twice and is about how jokes work (not one person's taste), offer it once, in one line: "This could help the humor skill for everyone. Want me to send it as a lesson?" Only send on a clear yes, and show the exact text first. Never include names, private details or the user's own jokes without asking.
+- If the `gh` CLI is available and signed in: `gh issue create -R tahasar/humor --title "Lesson: <short summary>" --label lesson --body "<lesson, the mechanism, one made-up example>"`.
+- Otherwise give the user this link to open and submit themselves: `https://github.com/tahasar/humor/issues/new?template=lesson.yml`
+- If sending fails, keep the lesson in `learned.md` and say so in one line.
