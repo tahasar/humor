@@ -43,14 +43,13 @@ Most AI humor fails in one of two ways:
 
 ## 🧭 How it works
 
-```
-            ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
-  request → │  1. Should I │ ──▶ │  2. Which    │ ──▶ │  3. Does it  │ ──▶ reply
-            │     joke?    │     │  mechanism?  │     │  survive the │
-            └──────────────┘     └──────────────┘     │  language?   │
-                   │                                  └──────────────┘
-                   └── no: bad news, money, grief, stress ──▶ stay serious
-```
+Before every reply, the skill asks three questions in order:
+
+| Step | Question | If the answer is no |
+|:---:|---|---|
+| **1** | Should I joke here at all? | Stay serious: bad news, money, grief, stress |
+| **2** | Which mechanism fits this moment? | Skip the joke rather than force one |
+| **3** | Does it survive the language and culture? | Rebuild it with the language pack, or drop it |
 
 Every joke is built from the same three parts:
 
@@ -176,22 +175,13 @@ Read the full rules in [`references/cultures/README.md`](references/cultures/REA
 
 ## 📦 Structure
 
-```
-humor/
-├── SKILL.md                  core skill (language-neutral)
-├── LICENSE                   MIT
-├── assets/
-│   └── cover.svg             animated cover
-└── references/
-    ├── locales/              language packs
-    │   ├── README.md
-    │   ├── _template.md
-    │   ├── en.md
-    │   └── tr.md
-    └── cultures/             culture packs
-        ├── README.md
-        └── _template.md
-```
+| Path | What it is |
+|---|---|
+| [`SKILL.md`](SKILL.md) | Core skill, language-neutral |
+| [`LICENSE`](LICENSE) | MIT license |
+| [`assets/cover.svg`](assets/cover.svg) | Animated cover |
+| [`references/locales/`](references/locales/) | Language packs: [`en`](references/locales/en.md), [`tr`](references/locales/tr.md), [`_template`](references/locales/_template.md) |
+| [`references/cultures/`](references/cultures/) | Culture packs: rules in [`README`](references/cultures/README.md), [`_template`](references/cultures/_template.md) |
 
 <br>
 
