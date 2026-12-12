@@ -19,6 +19,7 @@
 <p align="center">
   <a href="#-why">Why</a> ·
   <a href="#-how-it-works">How it works</a> ·
+  <a href="#-use-cases">Use cases</a> ·
   <a href="#%EF%B8%8F-install">Install</a> ·
   <a href="#-mechanisms">Mechanisms</a> ·
   <a href="#-packs">Packs</a> ·
@@ -54,6 +55,44 @@ Every joke is built from the same three parts:
 | Setup | Pivot | Punchline |
 |---|---|---|
 | Builds an expectation | The word or fact with a second reading | Forces the switch. The laugh is the switch. |
+
+<br>
+
+## 🎯 Use cases
+
+Anywhere your agent writes for people, and a smile would help.
+
+| Where | What `humor` adds |
+|---|---|
+| 🎬 **Video scripts and narration** | Punchlines placed for timing, `[beat]` pauses, running gags, callback endings |
+| 📱 **Titles, hooks and captions** | A twist in the first line, without clickbait or cringe |
+| 💬 **Social posts and newsletters** | One well-placed joke instead of five forced ones |
+| 🤖 **Chatbots and assistants** | Knows when to stay serious: bad news, money, health, support tickets |
+| 🎤 **Talks and presentations** | Openers, callbacks and closers that land with a room |
+| 🌍 **Translation and localization** | Rebuilds jokes that don't survive a language, instead of translating them word for word |
+| 🔍 **Explaining a joke** | Breaks it into setup, pivot and punchline, and names the mechanism |
+
+### 💬 How to use it
+
+Once installed, your agent loads `humor` on its own when a task fits. You can also ask for it directly.
+
+```text
+Write a 60-second video script about daylight saving time. Use the humor skill.
+```
+
+```text
+Give me 5 YouTube titles for this video. Funny, but no clickbait.
+```
+
+```text
+This joke works in English. Adapt it for a Turkish audience.
+```
+
+```text
+Why is this joke funny? Explain the mechanism.
+```
+
+In Claude Code you can also call it by name: `/humor`.
 
 <br>
 
