@@ -216,6 +216,7 @@ Read the full rules in [`references/cultures/README.md`](references/cultures/REA
 |---|---|
 | [`SKILL.md`](SKILL.md) | Core skill, language-neutral |
 | [`LICENSE`](LICENSE) | MIT license |
+| [`learned.template.md`](learned.template.md) | Starting point for `learned.md`, where the skill saves lessons from your feedback |
 | [`assets/`](assets/) | Animated cover and the How it works diagram |
 | [`references/locales/`](references/locales/) | Language packs: [`en`](references/locales/en.md), [`tr`](references/locales/tr.md), [`_template`](references/locales/_template.md) |
 | [`references/cultures/`](references/cultures/) | Culture packs: rules in [`README`](references/cultures/README.md), [`_template`](references/cultures/_template.md) |

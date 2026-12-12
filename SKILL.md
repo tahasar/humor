@@ -124,4 +124,28 @@ Culture packs in `references/cultures/` describe how a specific community jokes 
 
 ## 9. Learning from feedback
 
-When the user says something is or is not funny, treat it as a rule: keep doing that kind of joke, or stop. If you have persistent memory, save the feedback in the user's own words.
+This skill learns from the person you write for. Do it on your own, without being asked.
+
+**Before writing a joke:** if `learned.md` exists next to this file, read it first. Its lessons override the general rules above when they conflict.
+
+**Notice feedback.** Treat any of these as a signal:
+- A rating ("7/10", "3", "not funny", "this one's great").
+- A reaction (laughing, "lol", "haha", a keyboard smash, or a flat "ok" / no reaction to an obvious joke).
+- A rewrite: the user edits your joke or tells you how it would work better. Their version is the strongest lesson.
+- A question like "I don't get it": the joke needed context, so it failed.
+
+**Turn it into a lesson.** Ask what the mechanism did, not what the topic was:
+- Good: "Endings with a real, concrete detail land; endings that explain the joke don't."
+- Bad: "User liked the Pringles joke."
+One or two lines per lesson. Generic and reusable. No names, private details or anything the user said about their life.
+
+**Save it, using the first option that works:**
+1. Append it to `learned.md` in this skill's folder, under a dated heading. If the file doesn't exist, create it from `learned.template.md`.
+2. If the folder is read-only (e.g. claude.ai), save it to persistent memory, in the user's own words where possible.
+3. If neither is available, apply it for the rest of the conversation and say once that it won't be remembered next time.
+
+**Keep the file healthy.** Merge a new lesson into an existing one instead of repeating it. If a lesson is contradicted twice, remove it. Keep `learned.md` under about 40 lines.
+
+**Don't announce every save.** One short line is enough ("Noted: shorter punchlines."), or nothing at all if the user is busy.
+
+**Share good lessons.** If a lesson keeps proving true and isn't personal taste, suggest the user contribute it to the skill's repository as a pull request.
