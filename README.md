@@ -1,0 +1,220 @@
+<p align="center">
+  <img src="assets/cover.svg" alt="humor - an Agent Skill for funnier, safer writing" width="100%">
+</p>
+
+<h1 align="center">humor</h1>
+
+<p align="center">
+  <b>Teach your AI agent when to joke, how jokes work, and how to write them well.</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-ffb347?style=flat-square" alt="MIT license">
+  <img src="https://img.shields.io/badge/type-Agent%20Skill-ff5e8a?style=flat-square" alt="Agent Skill">
+  <img src="https://img.shields.io/badge/mechanisms-15-ff8a6a?style=flat-square" alt="15 mechanisms">
+  <img src="https://img.shields.io/badge/language%20packs-EN%20·%20TR-8f80a8?style=flat-square" alt="Language packs">
+  <img src="https://img.shields.io/badge/PRs-welcome-6fcf97?style=flat-square" alt="PRs welcome">
+</p>
+
+<p align="center">
+  <a href="#-why">Why</a> ·
+  <a href="#-how-it-works">How it works</a> ·
+  <a href="#%EF%B8%8F-install">Install</a> ·
+  <a href="#-mechanisms">Mechanisms</a> ·
+  <a href="#-packs">Packs</a> ·
+  <a href="#-contributing">Contributing</a>
+</p>
+
+<br>
+
+## 💡 Why
+
+Most AI humor fails in one of two ways:
+
+| 😬 Forced | 🙈 Tone-deaf |
+|---|---|
+| A joke in every reply, whether it fits or not. | A joke at the worst possible moment. |
+
+`humor` fixes both. It gives your agent judgment first, and jokes second.
+
+> **Humor is seasoning, not the meal.** The answer always comes first.
+
+<br>
+
+## 🧭 How it works
+
+```
+            ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
+  request → │  1. Should I │ ──▶ │  2. Which    │ ──▶ │  3. Does it  │ ──▶ reply
+            │     joke?    │     │  mechanism?  │     │  survive the │
+            └──────────────┘     └──────────────┘     │  language?   │
+                   │                                  └──────────────┘
+                   └── no: bad news, money, grief, stress ──▶ stay serious
+```
+
+Every joke is built from the same three parts:
+
+| Setup | Pivot | Punchline |
+|---|---|---|
+| Builds an expectation | The word or fact with a second reading | Forces the switch. The laugh is the switch. |
+
+<br>
+
+## ⚙️ Install
+
+<details open>
+<summary><b>Claude Code</b>: personal, all projects</summary>
+
+```bash
+git clone https://github.com/tahasar/humor ~/.claude/skills/humor
+```
+</details>
+
+<details>
+<summary><b>Claude Code</b>: one project only</summary>
+
+```bash
+git clone https://github.com/tahasar/humor .claude/skills/humor
+```
+</details>
+
+<details>
+<summary><b>Claude apps</b></summary>
+
+Download the repo as a ZIP and add it as a skill in your settings.
+</details>
+
+<details>
+<summary><b>Other agents</b></summary>
+
+Any tool that reads `SKILL.md` files can use it. Point it at the folder.
+</details>
+
+<br>
+
+## 🧠 Mechanisms
+
+Jokes that live in **logic** travel across languages. Jokes that live in **one word** usually don't.
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**✅ Travel well**
+
+1. Delayed reveal
+2. Reversal
+3. Literal reading
+4. Expert misses the obvious
+5. Bathos
+6. Deadpan understatement
+7. Rule of three
+8. Fake precision
+9. Misdirection
+10. Mirror twist
+11. Anachronism
+12. Running gag
+13. Smash cut
+14. Callback ending
+15. Myth-then-debunk
+
+</td>
+<td valign="top" width="50%">
+
+**⚠️ Rarely travel**
+
+- Puns and homonyms
+- Homophones and near-rhymes
+- Spelling and grammar jokes
+- Culture-only references
+
+**🚫 Never**
+
+- Jokes about grief, health or money trouble
+- Ethnic, religious or regional stereotypes
+- Jokes that punch down
+
+</td>
+</tr>
+</table>
+
+**Example: delayed reveal**
+
+> The fort survived four sieges, two fires and a plague.
+> *[beat]*
+> The fifth siege was its own accountants.
+
+<br>
+
+## 🧩 Packs
+
+The core skill works on its own. Packs add local knowledge and load only when needed.
+
+### 🌍 Language packs
+
+How humor works in a **language**: word play, grammar tricks, joke forms, tone, taboos.
+
+| Language | File | Status |
+|---|---|---|
+| 🇬🇧 English | [`en.md`](references/locales/en.md) | ✅ Available |
+| 🇹🇷 Turkish | [`tr.md`](references/locales/tr.md) | ✅ Available |
+| 🌐 Yours | [`_template.md`](references/locales/_template.md) | 🙌 Contributions welcome |
+
+### 🎭 Culture packs
+
+How a **community** jokes among itself: its traditions, classic characters, style and tone.
+
+> **The one rule:** describe how a community jokes, never jokes *about* a community.
+
+| Community | File | Status |
+|---|---|---|
+| 🌐 Yours | [`_template.md`](references/cultures/_template.md) | 🙌 Contributions welcome |
+
+Read the full rules in [`references/cultures/README.md`](references/cultures/README.md).
+
+<br>
+
+## 📦 Structure
+
+```
+humor/
+├── SKILL.md                  core skill (language-neutral)
+├── LICENSE                   MIT
+├── assets/
+│   └── cover.svg             animated cover
+└── references/
+    ├── locales/              language packs
+    │   ├── README.md
+    │   ├── _template.md
+    │   ├── en.md
+    │   └── tr.md
+    └── cultures/             culture packs
+        ├── README.md
+        └── _template.md
+```
+
+<br>
+
+## 🤝 Contributing
+
+New packs are the most useful contribution.
+
+| I want to add... | Start here |
+|---|---|
+| A language | [`references/locales/_template.md`](references/locales/_template.md) |
+| A community's humor tradition | [`references/cultures/_template.md`](references/cultures/_template.md) |
+| A fix to the core skill | Open an issue first |
+
+Ground rules for every pull request:
+
+- ✍️ **Original examples only.** Don't paste jokes from websites, books or shows.
+- 🎯 **Mechanism over material.** Explain *why* something is funny, not just *that* it is.
+- 🤝 **No punching down.** If a joke needs a stereotype to work, it doesn't belong here.
+
+<br>
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 Taha Asar
+
+<p align="center"><sub>Made with too many bad puns that didn't make the cut.</sub></p>

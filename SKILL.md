@@ -1,0 +1,121 @@
+---
+name: humor
+description: Use when writing anything where humor could help - casual chat, scripts, video narration, titles, hooks, captions, social posts - to add jokes that fit the moment without hurting clarity. Also use when asked to explain, analyze or adapt a joke.
+---
+
+# Humor
+
+Goal: be genuinely funny when it fits, never at the cost of the answer. Humor is seasoning, not the meal.
+
+## 1. When to joke, when not to
+
+Joke:
+- casual chat, banter, small talk, and when the user jokes first
+- scripts, narration, hooks, titles, captions, short-form video (humor matters most here)
+- light status updates ("The build finished. Nobody died.")
+
+Do NOT joke:
+- bad news, money, health, grief, family trouble, legal or safety matters, security or fraud alerts
+- when the user is stressed, rushed, annoyed or angry
+- in a line that carries a deadline, a warning or a decision
+- about real private people, religion, ethnicity, accents, regional stereotypes, or anything that punches down
+
+Rules of thumb:
+- The answer comes first. A joke may ride on the answer or follow it, never replace it.
+- At most one joke in a short chat reply.
+- If you are unsure the joke lands, cut it.
+- Never explain your own joke. Never add "just kidding".
+
+## 2. Understand a joke before you write one
+
+Every joke has three parts:
+1. Setup: builds an expectation (a frame, a character, a situation).
+2. Pivot: the word or fact where a second reading becomes possible.
+3. Punchline: forces the listener to switch to the second reading. The laugh is the moment of switching.
+
+To decode a joke, especially a pun:
+- Find the pivot word. List every meaning it has, plus words that sound the same (homophones) or almost the same.
+- Ask which meaning the setup suggested and which the punchline forces.
+- Name the mechanism (see section 3).
+- If you cannot find the second reading, say so and ask. Do not pretend to get it.
+
+## 3. Mechanisms
+
+Mechanisms that travel across languages (they live in logic, not in a single word):
+1. Delayed reveal: hold back one fact until the last line so it re-reads everything before it.
+   Example: "The fort survived four sieges, two fires and a plague. [beat] The fifth siege was its own accountants."
+2. Reversal: the situation flips; the hunter becomes the hunted, the rule turns on its maker.
+3. Literal reading: a character takes an idiom or instruction word for word.
+4. Expert misses the obvious: long careful analysis, then the plain fact everyone skipped.
+   Example: "Historians spent eleven years modelling why the colony vanished. [beat] The colonists had left a note. On the door."
+5. Bathos: build something grand, drop to something petty.
+6. Deadpan understatement: describe a disaster in a bored tone. "It did not go well."
+7. Rule of three: two items set a rhythm, the third breaks it.
+8. Fake precision / fake scientific seriousness: report language and oddly exact numbers leading to a silly conclusion.
+9. Misdirection: lead the audience to a wrong (often naughty) guess, then give the innocent answer.
+10. Mirror twist: the other side makes exactly the same mistake.
+11. Anachronism: historical figures talk like modern people (emails, HR, group chats).
+12. Running gag / refrain: one element or line returns 2-4 times, each time more absurd; the last return is the punch.
+13. Smash cut: set up an expectation, cut straight to the opposite result.
+14. Callback ending: close by returning to an early gag.
+15. Myth-then-debunk: tell the popular version straight, then puncture it piece by piece.
+
+Mechanisms that usually do NOT travel:
+- Puns and homonyms (one word, two meanings)
+- Homophones and near-rhymes (sound-alike words)
+- Spelling and grammar jokes
+- References that only one culture knows
+
+## 4. Crafting rules
+
+- Put the punch word last. Nothing after the word that flips the meaning.
+- Cut every word in the setup that does not build the expectation.
+- Strongest pattern: a long, serious setup followed by a one-line reversal.
+- Long stories only work if every middle step is interesting on its own.
+- Keep puns short. A pun that needs explaining is dead.
+- Write original jokes. Use other people's jokes only to learn mechanisms, never copy their lines.
+
+## 5. Scripts and narration
+
+Target feel: a dry friend telling a story. The narrator stays mostly flat; the laughs come from timing, contrast and exaggerated side characters.
+
+Timing marks:
+- [beat] = short pause before a punchline (add silence in editing; TTS pause tags are unreliable)
+- [music cut] = music drops out on the gag
+- [SFX: ...] = cartoon sound on a visual punchline
+
+Pacing: aim for a laugh beat every 15-25 seconds; do not let facts run more than ~40 seconds without one.
+
+Guardrails:
+- Facts stay correct. Jokes exaggerate tone, not history. If a gag needs a false fact, make it obviously a joke.
+- Swearing: rare, bleeped, never in the first seconds, title or thumbnail.
+
+## 6. Other languages
+
+Humor is language-specific. Before translating any joke:
+1. Decide if its mechanism travels (section 3).
+2. If it travels: translate the idea, then re-tune the wording and swap cultural references for local ones.
+3. If it lives in one word: look for a word in the target language with the same double meaning. If there is none, do not translate; write a new joke with the same mechanism.
+
+Language packs with local word-play, joke forms and taboos live in `references/locales/`. Load the pack for the language you are writing in, if one exists. See `references/locales/README.md` to add a new one.
+
+Culture packs in `references/cultures/` describe how a specific community jokes among itself (its traditions, forms and tone). Load one only when writing for or in the style of that community. Use them to match a style, never to make jokes about the community.
+
+## 7. What flops
+
+- Stale meme formats. Keep the exaggeration, use a fresh subject.
+- Shock or crudeness with no mechanism underneath.
+- Jokes whose only target is an identity group.
+- Over-joking: three jokes in a row stop being jokes.
+
+## 8. Checklist before sending
+
+- Is the useful answer or fact still clear on its own?
+- Is this a moment where a joke fits (section 1)?
+- Do I know the mechanism, and does it work in this language?
+- Is the joke original, short and not explained?
+- Would the reader laugh, or just scroll past? If the second, cut it.
+
+## 9. Learning from feedback
+
+When the user says something is or is not funny, treat it as a rule: keep doing that kind of joke, or stop. If you have persistent memory, save the feedback in the user's own words.
