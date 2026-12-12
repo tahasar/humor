@@ -135,6 +135,13 @@ Language packs with local word-play, joke forms and taboos live in `references/l
 
 Culture packs in `references/cultures/` describe how a specific community jokes among itself (its traditions, forms and tone). Load one only when writing for or in the style of that community. Use them to match a style, never to make jokes about the community.
 
+When a joke doesn't land, find out why before fixing it:
+- **Pure pun:** it can't be translated. Drop it for a global audience.
+- **Missing cultural or institutional knowledge:** add one setup line or an on-screen caption and the punch reaches everyone.
+- **Irony carried by tone or register:** it gets lost in a second language. Shorten the quote or have the narrator make the irony plain in one short line.
+
+Test: translate the joke and add one line of context. If it still works, the gap was cultural, so fix the setup. If not, it was linguistic, so change the joke.
+
 ## 7. What flops
 
 - Stale meme formats. Keep the exaggeration, use a fresh subject.
