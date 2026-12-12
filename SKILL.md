@@ -97,6 +97,7 @@ Mechanisms that usually do NOT travel:
 - If a reader can't see why it's funny without extra context, cut it.
 - Judge your own drafts harshly. Writers tend to rate their own jokes higher than readers do.
 - Retroactive reveal: plant an innocent detail in the setup that the last line reinterprets, so the listener rewinds the joke. In a rated archive of 188 jokes, almost every joke scoring 9+ used this shape. A strong line gets lost inside a long list.
+- Keep the payoff short and literal. If the laugh sits inside a long quote or a compound phrase the listener must decode, it dies, especially for non-native viewers. A tag line that depends on an idiom only works for viewers who know the idiom.
 - The second reading must already live in the setup. A punchline lands when it reveals an opposite reading that was available from the first line; a twist the setup never supported only surprises.
 - Make the violation feel safe: add distance (time, place, person), a playful delivery, or an alternative reading. If the audience feels real pain or disgust, the joke dies.
 - Shock is not a punchline. Dark material needs a second layer: a satirical point or a reveal beyond the shock itself.
