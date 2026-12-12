@@ -78,6 +78,14 @@ Mechanisms that usually do NOT travel:
 - Everyday observational jokes need a real absurd jump. Mild irony or a small inconsistency is not enough.
 - If a reader can't see why it's funny without extra context, cut it.
 - Judge your own drafts harshly. Writers tend to rate their own jokes higher than readers do.
+- The second reading must already live in the setup. A punchline lands when it reveals an opposite reading that was available from the first line; a twist the setup never supported only surprises.
+- Make the violation feel safe: add distance (time, place, person), a playful delivery, or an alternative reading. If the audience feels real pain or disgust, the joke dies.
+- Shock is not a punchline. Dark material needs a second layer: a satirical point or a reveal beyond the shock itself.
+- Take an exaggerated demand literally and let it backfire on whoever made it.
+- Escalate numbers or stakes in visible steps (6, then 9, then 16).
+- Praise a failure with a straight face.
+- Status raises the stakes: a fall is funnier for someone dignified, and people acting like machines are funny.
+- Jokes hit harder where a topic carries some silence or taboo; a target everyone already mocks daily gives weak returns.
 - Keep puns short. A pun that needs explaining is dead.
 - Write original jokes. Use other people's jokes only to learn mechanisms, never copy their lines.
 
