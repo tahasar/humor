@@ -72,6 +72,12 @@ Mechanisms that usually do NOT travel:
 - Cut every word in the setup that does not build the expectation.
 - Strongest pattern: a long, serious setup followed by a one-line reversal.
 - Long stories only work if every middle step is interesting on its own.
+- Let a real, concrete detail deliver the punch (a name, an inscription, a number). Never end on commentary that explains the joke.
+- When the joke is a huge effort with a trivial answer, state the size of the effort as one hard number (months, pages, a large fee) on the line right before the punchline. Then make the punchline as short as possible.
+- Don't telegraph. If an early detail already gives away the ending, the surprise is gone. Hide the answer until the last line.
+- Everyday observational jokes need a real absurd jump. Mild irony or a small inconsistency is not enough.
+- If a reader can't see why it's funny without extra context, cut it.
+- Judge your own drafts harshly. Writers tend to rate their own jokes higher than readers do.
 - Keep puns short. A pun that needs explaining is dead.
 - Write original jokes. Use other people's jokes only to learn mechanisms, never copy their lines.
 
