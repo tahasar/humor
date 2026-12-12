@@ -109,6 +109,63 @@ Mechanisms that usually do NOT travel:
 - Keep puns short. A pun that needs explaining is dead.
 - Write original jokes. Use other people's jokes only to learn mechanisms, never copy their lines.
 
+### Pattern library
+
+Patterns that kept producing the strongest jokes across thousands of rated examples. Borrow the structure, never the wording.
+
+**Reveals**
+- The strongest reveal overturns the audience's basic reading of the scene, not just one detail. When outlining, ask: what does the listener assume that the last line can overturn?
+- Plant an innocent detail in the setup that becomes evidence or a weapon in the payoff. Before finishing, check whether any setup detail can return with a new meaning.
+- Build a list that looks like praise or nostalgia, then let the last line reread every item as evidence of something else. Each item should work twice.
+- Misdiagnosis reveal: the problem everyone is discussing turns out to be a different problem.
+- Let an outsider collapse a pretentious scene with one line, and let a third character deliver the reveal instead of the narrator. The less explained, the better.
+- Let a single corrected or misplaced word carry the reveal. One word changes the situation more cleanly than an explanation.
+- Hide the punchline inside a number and let the listener do the arithmetic. The half-second of calculation makes the laugh bigger.
+- Let an apparently passive object or bystander speak in the last beat, ideally on the third beat of a rule of three.
+
+**Logic and counter-moves**
+- Counter-move: let a character beat the other with the other's own rule or logic, delivered calmly.
+- Follow the letter of a rule while defeating its spirit.
+- Grant a wish or apply a rule with perfect, literal logic so the result backfires. Sound logic leaves the audience nothing to do but laugh.
+- Answer the hidden tension behind a question rather than the question itself. These jokes rarely need wordplay and translate well.
+- Ask a question with two readings; the audience hears one, the answer uses the other. Plant the expected reading clearly.
+- Child logic: a correctly learned rule applied in the wrong place. The innocence softens a sharp conclusion.
+
+**Character**
+- Unaware narrator: the speaker confesses a flaw without noticing it. State the wrong conclusion with full confidence; the laugh lives in the gap.
+- Quiet revenge: the character who seems weakest holds the real power and reveals it calmly. This archetype crosses cultures well.
+- Treat the absurd as routine: react to a disaster by fixing on a tiny practical detail. Suits a flat, deadpan delivery.
+
+**Tone and framing**
+- Register transfer: describe a dramatic event in corporate, bureaucratic or customer-service language. The mismatch is the joke.
+- Put absurd content inside a serious official format (sign, label, press release, criteria list).
+- Pick one unnecessary qualifier in an official sentence and imagine the scene it implies.
+- Wrap worse news or a bigger insult in a comforting frame. The frame lowers the guard, the content lands harder.
+- Bathos on a grand question: answer it with a small, everyday consequence.
+- Define a concept by staging its purest example instead of describing it.
+
+**Structure and rhythm**
+- The longer and more serious the build-up, the smaller and more ordinary the last line should be.
+- Match setup length to the payoff. A long story that ends in one pun feels like a cheat.
+- Repeat a line three or more times with a stable meaning, then let the final repetition mean something new.
+- Escalating confessions: each speaker reveals something worse than the last, in three or four steps.
+- A precise, sober list whose final item pays off a small detail planted at the start.
+- Audience trap: pose a question the listener will answer wrong, then reveal the obvious answer.
+- When the last beat is an action rather than a line, show it and keep the narrator silent.
+- A proven joke structure can be re-skinned with a new surface. Borrow structures, never wording.
+
+**Language and wordplay**
+- Prefer literalized idioms that exist in many languages over sound-alike puns.
+- Before discarding a pun, check whether the double meaning survives or can be adapted with a local equivalent.
+- Plant the double meaning inside a field's own jargon; the professional frame makes it feel natural.
+
+**What to avoid**
+- Topical references rot; structural jokes last. If the listener must be told about the reference, it won't land.
+- Crudeness is rarely the engine of a laugh; remove it unless it is the point.
+- When a strong joke punches down, keep its structure and swap the target for something safe.
+- Popularity is not the measure: crowd-pleasing puns can die in a second language, and dry observational one-liners can suit a deadpan voice better. Judge material by your own voice.
+- Jokes about how jokes work reward an audience that knows the form. Use them as a wink, not the main gag.
+
 ## 5. Scripts and narration
 
 Target feel: a dry friend telling a story. The narrator stays mostly flat; the laughs come from timing, contrast and exaggerated side characters.
