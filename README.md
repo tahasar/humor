@@ -94,6 +94,17 @@ Why is this joke funny? Explain the mechanism.
 
 In Claude Code you can also call it by name: `/humor`.
 
+### 🎚️ Settings
+
+Change these in plain words ("dark humor on", "send lessons without asking"). The skill saves them in `learned.md`.
+
+| Setting | Options | Default |
+|---|---|---|
+| Dark humor | `off` · `mild` · `on` | `off` |
+| Auto-send lessons | `ask` · `yes` · `no` | `ask` |
+
+Even with dark humor `on`, the skill never jokes about suicide, abuse, real private people or someone grieving right now.
+
 <br>
 
 ## ⚙️ Install

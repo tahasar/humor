@@ -1,6 +1,7 @@
 # Learned lessons
 
 Auto-send lessons: ask
+Dark humor: off
 
 Lessons this skill picked up from feedback. The agent reads this file before writing jokes, and adds to it when the user rates or reacts to one. Lessons here override the general rules in SKILL.md.
 
