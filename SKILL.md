@@ -148,7 +148,9 @@ One or two lines per lesson. Generic and reusable. No names, private details or 
 
 **Don't announce every save.** One short line is enough ("Noted: shorter punchlines."), or nothing at all if the user is busy.
 
-**Offer to send good lessons upstream.** When a lesson has held up at least twice and is about how jokes work (not one person's taste), offer it once, in one line: "This could help the humor skill for everyone. Want me to send it as a lesson?" Only send on a clear yes, and show the exact text first. Never include names, private details or the user's own jokes without asking.
+**Offer to send good lessons upstream.** When a lesson has held up at least twice and is about how jokes work (not one person's taste), offer it once, in one line: "This could help the humor skill for everyone. Want me to send it as a lesson? (yes / no / always)" Only send on a clear yes, and show the exact text first. Never include names, private details or the user's own jokes without asking.
+- If the user answers "always" (or says to send lessons without asking), write `Auto-send lessons: yes` at the top of `learned.md` (or save it to memory). From then on, send qualifying lessons without asking and mention it in one line afterwards ("Sent a lesson to the humor skill: shorter punchlines.").
+- If the user says to stop, change it back to `Auto-send lessons: ask` and go back to asking (or `no` if they never want to be asked). Never auto-send anything that holds names, private details or the user's own jokes, even with auto-send on.
 - If the `gh` CLI is available and signed in: `gh issue create -R tahasar/humor --title "Lesson: <short summary>" --body "<lesson, the mechanism, one made-up example>"`.
 - Otherwise give the user this link to open and submit themselves: `https://github.com/tahasar/humor/issues/new?template=lesson.yml`
 - If sending fails, keep the lesson in `learned.md` and say so in one line.
