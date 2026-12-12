@@ -45,17 +45,9 @@ Most AI humor fails in one of two ways:
 
 Before every reply, the skill asks three questions in order:
 
-```mermaid
-flowchart TD
-    A([Request]) --> B{Step 1: Should I joke?}
-    B -- no --> X([Stay serious])
-    B -- yes --> C{Step 2: Which mechanism fits?}
-    C -- none --> Y([Skip the joke])
-    C -- found --> D{Step 3: Survives the language?}
-    D -- no --> E[Rebuild with the language pack]
-    E --> D
-    D -- yes --> F([Reply with the joke])
-```
+<p align="center">
+  <img src="assets/how-it-works.svg" alt="Three questions before every joke: should I joke, which mechanism fits, does it survive the language" width="520">
+</p>
 
 Every joke is built from the same three parts:
 
@@ -185,7 +177,7 @@ Read the full rules in [`references/cultures/README.md`](references/cultures/REA
 |---|---|
 | [`SKILL.md`](SKILL.md) | Core skill, language-neutral |
 | [`LICENSE`](LICENSE) | MIT license |
-| [`assets/cover.svg`](assets/cover.svg) | Animated cover |
+| [`assets/`](assets/) | Animated cover and the How it works diagram |
 | [`references/locales/`](references/locales/) | Language packs: [`en`](references/locales/en.md), [`tr`](references/locales/tr.md), [`_template`](references/locales/_template.md) |
 | [`references/cultures/`](references/cultures/) | Culture packs: rules in [`README`](references/cultures/README.md), [`_template`](references/cultures/_template.md) |
 
