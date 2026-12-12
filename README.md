@@ -45,11 +45,17 @@ Most AI humor fails in one of two ways:
 
 Before every reply, the skill asks three questions in order:
 
-| Step | Question | If the answer is no |
-|:---:|---|---|
-| **1** | Should I joke here at all? | Stay serious: bad news, money, grief, stress |
-| **2** | Which mechanism fits this moment? | Skip the joke rather than force one |
-| **3** | Does it survive the language and culture? | Rebuild it with the language pack, or drop it |
+```mermaid
+flowchart TD
+    A([Request]) --> B{Step 1: Should I joke?}
+    B -- no --> X([Stay serious])
+    B -- yes --> C{Step 2: Which mechanism fits?}
+    C -- none --> Y([Skip the joke])
+    C -- found --> D{Step 3: Survives the language?}
+    D -- no --> E[Rebuild with the language pack]
+    E --> D
+    D -- yes --> F([Reply with the joke])
+```
 
 Every joke is built from the same three parts:
 
