@@ -11,8 +11,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/license-MIT-ffb347?style=flat-square" alt="MIT license">
   <img src="https://img.shields.io/badge/type-Agent%20Skill-ff5e8a?style=flat-square" alt="Agent Skill">
-  <img src="https://img.shields.io/badge/mechanisms-15-ff8a6a?style=flat-square" alt="15 mechanisms">
-  <img src="https://img.shields.io/badge/packs-2%20lang%20·%205%20audiences-8f80a8?style=flat-square" alt="2 language packs, 5 audience packs">
+  <img src="https://img.shields.io/badge/mechanisms-21-ff8a6a?style=flat-square" alt="21 mechanisms">
+  <img src="https://img.shields.io/badge/packs-2%20lang%20·%206%20audiences-8f80a8?style=flat-square" alt="2 language packs, 6 audience packs">
   <img src="https://img.shields.io/badge/evals-58%2F60%20(%2B30%20pp)-5ec4b6?style=flat-square" alt="Evals: 58/60 (+30 pp)">
   <img src="https://img.shields.io/badge/PRs-welcome-6fcf97?style=flat-square" alt="PRs welcome">
 </p>
@@ -267,6 +267,12 @@ Jokes that live in **logic** travel across languages. Jokes that live in **one w
 13. Smash cut
 14. Callback ending
 15. Myth-then-debunk
+16. Game of the scene (heightening)
+17. Misplaced focus
+18. Clash of context (far analogy)
+19. Absurd hyperbole (one impossible thing)
+20. Balanced self-deprecation
+21. Tag / topper
 
 </td>
 <td valign="top" width="50%">
@@ -313,7 +319,7 @@ The core skill works on its own. Packs load only when needed and split cleanly i
 
 ### 🎭 Audience packs
 
-Real audiences overlap like a Venn diagram, not a rigid tree. Agents can **layer 1–2 (at most 3) packs** at once — broad + narrow (e.g. `european` + `bavarian`, where narrow overrides broad) or intersecting groups (e.g. `en` + `british` + `office`, or `tr` + `anatolian` + `developers`).
+Real audiences overlap like a Venn diagram, not a rigid tree. Agents can **layer 1–2 (at most 3) packs** at once — broad + narrow (e.g. `european` + `bavarian`, where narrow overrides broad) or intersecting groups (e.g. `en` + `british` + `office`, or `tr` + `turkish` + `developers`).
 
 > **The one rule:** describe how an audience jokes among itself, never jokes *about* an audience.
 
@@ -326,6 +332,7 @@ Real audiences overlap like a Venn diagram, not a rigid tree. Agents can **layer
 - [`anatolian.md`](references/audiences/regions/anatolian.md) — calm counter-logic, hospitality rituals, polite-surface irony
 - [`british.md`](references/audiences/regions/british.md) — dry understatement, self-deprecation, weaponized politeness
 - [`russian.md`](references/audiences/regions/russian.md) — stoic deadpan, bureaucratic irony, kitchen-table absurdism
+- [`turkish.md`](references/audiences/regions/turkish.md) — urban deadpan escalation, bureaucratic satire, street-level wit
 
 </td>
 <td valign="top" width="50%">
@@ -348,13 +355,14 @@ Read the full rules and layering guide in [`references/audiences/README.md`](ref
 
 | Path | What it is |
 |---|---|
-| [`SKILL.md`](SKILL.md) | Core skill, language-neutral (~9.5 KB; loads references on demand) |
+| [`SKILL.md`](SKILL.md) | Core skill, language-neutral (~12 KB; loads references on demand) |
 | [`.claude-plugin/`](.claude-plugin/) | Claude Code plugin & marketplace manifests ([`plugin.json`](.claude-plugin/plugin.json), [`marketplace.json`](.claude-plugin/marketplace.json)) |
 | [`evals/`](evals/) | Reproducible blind A/B benchmark prompts ([`cases.json`](evals/cases.json)) and 10-point [`rubric.md`](evals/rubric.md) |
 | [`.github/`](.github/) | PR checklist and issue forms for lessons, language packs, and audience packs |
 | [`learned.template.md`](learned.template.md) | Starting point for `learned.md`, where the skill saves lessons and settings |
 | [`assets/`](assets/) | Animated cover, How it works diagram and blind A/B evals scorecard |
-| [`references/patterns.md`](references/patterns.md) | Reusable comedic structures and patterns (loaded on demand) |
+| [`references/patterns.md`](references/patterns.md) | Comic forms and reusable joke shapes (loaded on demand) |
+| [`references/dark-humor.md`](references/dark-humor.md) | Distance levers and dark-humor shapes (loaded only when `mild`/`on`) |
 | [`references/learning.md`](references/learning.md) | Feedback storage and opt-in upstream lesson workflow (loaded on demand) |
 | [`references/locales/`](references/locales/) | Language packs: [`en`](references/locales/en.md), [`tr`](references/locales/tr.md), [`_template`](references/locales/_template.md) |
 | [`references/audiences/`](references/audiences/) | Composable audience packs: [`regions/`](references/audiences/regions/), [`groups/`](references/audiences/groups/), [`README`](references/audiences/README.md), [`_template`](references/audiences/_template.md) |

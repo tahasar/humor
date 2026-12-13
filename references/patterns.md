@@ -1,6 +1,21 @@
 # Pattern library
 
-Reusable joke shapes distilled from thousands of rated examples. Load this file when drafting original jokes, scripts, posts, or rewrites. Borrow the structure, never the wording.
+Reusable comic forms and joke shapes. Load this file when choosing a form (satire, banter/roast, narrative, dad joke, prank) or drafting original jokes, scripts, posts, or rewrites. Borrow the structure, never the wording.
+
+## Match the form to the moment
+
+Different kinds of humor obey different rules. Pick the form before picking a mechanism:
+
+| Form | What it is | Key rule |
+|---|---|---|
+| **Humor / Satire** | A sustained lens or comic premise across a piece | Build one clear gap between real reality and comic reality; don't stack unrelated gags. |
+| **Conversational wit** | A fast, one-beat verbal turn inside live chat | Ride an assumption, idiom or detail already in the user's message. Zero setup needed. |
+| **Narrative joke** | A standalone mini-story with a reveal | Keep scene-setting to 1–2 lines; stop on the punch word. |
+| **Banter / Teasing / Roast** | Playful jabs between willing participants | Aim at chosen habits or quirks the target can laugh at, never raw insecurities. Exaggerate enough to signal play, and leave an opening to fire back. |
+| **Practical joke ideas** | Real-world or digital playful tricks | Confuse, never frighten, hurt or humiliate. Must reverse in seconds with zero damage. Test: will the target laugh at the reveal? If not, reject it. |
+| **Groaners / Dad jokes** | Deliberately corny wordplay or flat logic | Only when asked or in playful banter. Deliver completely dry; never apologize for how bad it is. |
+
+Default social style: use **affiliative** (shared, warm) or **self-enhancing** (light perspective on troubles) humor. Use **aggressive** humor (roasts, sharp satire) only when explicitly invited. Avoid needy **self-defeating** jokes that fish for pity.
 
 ## Reveals
 - **Scene-overturning reveal:** The strongest reveal overturns the audience's basic reading of the scene, not just one detail. When outlining, ask: what does the listener assume that the last line can overturn?

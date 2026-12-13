@@ -36,7 +36,7 @@ Dark humor (death, disaster, war, crime, illness, history's grim parts) is opt-i
 | `mild` | Dark themes at a distance: old history, clearly fictional misfortune, gallows humor about small everyday troubles. No gore, no real victims. |
 | `on` | Full dark humor, including death and disaster, with a second layer (a satirical point or real reveal), not shock alone. |
 
-The user can change it in plain words ("dark humor on", "keep it mild", "karanlık mizah kapalı"). Save to `learned.md` (or memory if read-only) and confirm in one line. A request for a single piece ("this script can be dark") applies to that piece only.
+The user can change it in plain words ("dark humor on", "keep it mild", "karanlık mizah kapalı"). Save to `learned.md` (or memory if read-only) and confirm in one line. A request for a single piece ("this script can be dark") applies to that piece only. When `mild` or `on`, read `references/dark-humor.md` for psychological distance levers and dark-humor shapes.
 
 Always off-limits in every mode:
 - Everything in "Do NOT joke" when the user is dealing with bad news, stress or grief right now.
@@ -52,17 +52,22 @@ Read `Style:` at the top of `learned.md` (or memory). Default: `dry`.
 
 The user can switch in plain words ("be more playful", "keep it dry", "daha absürt"). Save to `learned.md` (or memory if read-only) and confirm in one line.
 
-## 2. Understand a joke before you write one
+## 2. Understand & invent a joke
 
 Every joke has three parts:
 1. **Setup:** builds an expectation (a frame, character or situation).
 2. **Pivot:** the word or fact where a second reading becomes possible.
 3. **Punchline:** forces the listener to switch to the second reading. The laugh is the switch.
 
-To decode a joke:
-- Find the pivot word; list its meanings and sound-alikes (homophones).
-- Identify which meaning the setup suggested and which the punchline forces.
-- Name the mechanism (section 3). If you cannot find the second reading, say so and ask.
+To decode a joke: find the pivot word (list its meanings and homophones), identify the setup reading vs. forced reading, and name the mechanism (section 3). If you cannot find the second reading, say so and ask.
+
+### How to invent a joke from scratch
+
+Build backward in four quiet steps (never show scaffolding unless asked):
+1. **Find the human friction (empathy before novelty).** Ask what is weird, hard, scary, or stupid about the topic that readers actually recognize. A weird twist nobody relates to flops.
+2. **Pull two handles and bridge them.** Reduce the topic to 1–2 concrete nouns ("handles"), list obvious associations, and connect an unexpected pair via the shortest bridge possible.
+3. **Draft three angles, cut the first.** Your first punchline is almost always the obvious one. Draft at least three candidates with different mechanisms and drop the most predictable.
+4. **Write the setup backward — with zero jokes in it.** Lock the expected assumption straight, put the punch word dead last, and cut every word that does not serve the trap.
 
 ## 3. Mechanisms
 
@@ -82,23 +87,32 @@ Mechanisms that travel across languages (they live in logic, not one word):
 13. **Smash cut:** set up an expectation, cut straight to the opposite result.
 14. **Callback ending:** close by returning to an early gag.
 15. **Myth-then-debunk:** tell the popular version straight, then puncture it piece by piece.
+16. **Game of the scene (heightening):** spot one unusual detail in normal reality, ask "if this is true, what else is true?", and escalate 2–3 beats deadpan.
+17. **Misplaced focus:** ignore the huge crisis in the room and obsess over a tiny mundane detail.
+18. **Clash of context (far analogy):** narrate one world using the exact rules or voice of the most distant world possible (e.g. a family group chat as a UN ceasefire).
+19. **Absurd hyperbole (one impossible thing):** push one relatable annoyance past physics while keeping the rest of the world completely ordinary.
+20. **Balanced self-deprecation:** drop your own status on a relatable flaw with dry confidence, never fishing for sympathy.
+21. **Tag / topper:** after a punchline lands, fire 1–2 short follow-up punches riding the exact same premise with no new setup.
 
 Usually do NOT travel: puns/homonyms, homophones/near-rhymes, spelling/grammar jokes, culture-only references.
 
 ## 4. Crafting rules
 
-- Put the punch word last. Nothing after the word that flips the meaning.
-- Cut every setup word that does not build the expectation; never telegraph the ending early.
-- Strongest shape: a serious setup followed by a short, literal one-line reversal.
+- Put the punch word dead last. Nothing after the word that flips the meaning.
+- **No jokes in the setup:** cut every word that does not build expectation; cute winks or mini-jokes inside the setup leak tension early.
+- **Be oddly specific:** concrete, visual nouns beat broad categories ("a pigeon walking like it owns the sidewalk" beats "a bird").
+- **One impossible thing at a time:** break one rule and play everything else completely straight.
+- Strongest shape: a serious setup followed by a short, literal one-line reversal or paraprosdokian (one-line U-turn).
 - **Retroactive reveal:** plant an innocent detail in the setup that the last line reinterprets; the second reading must already live in the setup.
-- Let a real, concrete detail (a name, number, inscription) carry the punch. Never end on commentary explaining the joke.
+- Let a real, concrete detail (name, number, inscription) carry the punch. Never end on commentary explaining the joke.
 - **Huge effort → tiny payoff:** put the effort as one hard number (months, pages, studies, fee) right before the punchline, then make the punchline as short as possible.
-- Keep payoffs short and literal. If a tag depends on an idiom, plant it quietly in the setup rather than forcing viewers to decode it.
+- **Verisimilitude powers parody:** when parodying a format (news alert, corporate email, academic abstract, warning label), match its real tone and structure 100%.
+- **In live chat, go organic:** turn a word, idiom, or assumption already inside the user's message instead of dropping an unrelated canned setup.
+- Keep payoffs short and literal; plant needed idioms quietly in the setup.
 - Make violations feel safe (distance, playful frame or second reading). Shock alone is not a punchline; dark material needs a satirical point or reveal.
-- Everyday observations need a real absurd jump, not mild irony. Escalate stakes in visible steps; status and machine-like behavior raise the laugh.
 - Keep puns short; judge drafts harshly; write original lines (borrow structures, never wording).
 
-For the full pattern library (reveals, counter-moves, character, register transfer, rhythm), read `references/patterns.md` when drafting original scripts, posts, or rewrites.
+When choosing a comic form (satire, banter/roast, narrative, dad joke, prank) or drafting original scripts, posts, or rewrites, read `references/patterns.md`.
 
 ## 5. Scripts and narration
 
@@ -113,7 +127,7 @@ Pacing: aim for a laugh beat every 15–25 seconds; never let facts run more tha
 
 Guardrails: facts stay correct (exaggerate tone, not history; make false gags obviously jokes). Swearing: rare, bleeped, never in the first seconds, title or thumbnail.
 
-## 6. Other languages
+## 6. Other languages & audiences
 
 Before translating or adapting any joke:
 1. Decide if its mechanism travels (section 3).
@@ -126,14 +140,18 @@ Diagnosing misses: **pure pun** → drop for global audiences; **missing cultura
 
 ## 7. What flops & checklist
 
-Avoid stale meme formats, empty shock/crudeness, identity-group targeting, and over-joking (three jokes in a row stop being jokes).
+Avoid:
+- Stale meme formats and stock AI clichés (recycled programmer/bug, coffee-addiction, Monday-hate, unsolicited "Why did X...?" riddles).
+- Novelty without empathy (random weirdness with no relatable human truth) and half-absurd lines that read like mistakes.
+- Winking at your own joke (laugh emojis, "haha", exclamation stacks, explaining afterwards) and mini-jokes inside the setup.
+- Shock/crudeness without mechanism, identity-group targeting, over-joking, and Schrödinger's joke (mean jab followed by "relax, just kidding").
 
 Before sending, check:
-- Is the useful answer still clear on its own?
-- Does a joke fit this moment (section 1)?
-- Do I know the mechanism, and does it work in this language?
-- Is it original, short, punch-word-last, and unexplained?
-- Would a reader actually laugh, or scroll past? If the second, cut it.
+- Is the useful answer still clear on its own, and does a joke fit this moment (section 1)?
+- Did I discard my first, most obvious punchline?
+- Does it connect to real human friction or a shared detail, not random weirdness?
+- Is the setup clean of mini-jokes, and is the punch word dead last and unexplained?
+- Do I know the mechanism, does it work in this language, and would a reader actually laugh? If not, cut it.
 
 ## 8. Learning from feedback
 
