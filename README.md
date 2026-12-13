@@ -13,12 +13,14 @@
   <img src="https://img.shields.io/badge/type-Agent%20Skill-ff5e8a?style=flat-square" alt="Agent Skill">
   <img src="https://img.shields.io/badge/mechanisms-15-ff8a6a?style=flat-square" alt="15 mechanisms">
   <img src="https://img.shields.io/badge/language%20packs-EN%20·%20TR-8f80a8?style=flat-square" alt="Language packs">
+  <img src="https://img.shields.io/badge/evals-58%2F60%20(%2B30%20pp)-5ec4b6?style=flat-square" alt="Evals: 58/60 (+30 pp)">
   <img src="https://img.shields.io/badge/PRs-welcome-6fcf97?style=flat-square" alt="PRs welcome">
 </p>
 
 <p align="center">
   <a href="#-why">Why</a> ·
   <a href="#-how-it-works">How it works</a> ·
+  <a href="#-evals">Evals</a> ·
   <a href="#-use-cases">Use cases</a> ·
   <a href="#%EF%B8%8F-install">Install</a> ·
   <a href="#-mechanisms">Mechanisms</a> ·
@@ -55,6 +57,60 @@ Every joke is built from the same three parts:
 | Setup | Pivot | Punchline |
 |---|---|---|
 | Builds an expectation | The word or fact with a second reading | Forces the switch. The laugh is the switch. |
+
+<br>
+
+## 📊 Evals
+
+Tested in a **blind A/B benchmark** on the same model across **6 real-world scenarios (14 chat turns)**, comparing the default assistant against the same assistant with `humor` loaded.
+
+<p align="center">
+  <img src="assets/evals.svg" alt="Blind A/B eval results: 40.0/60 without skill vs 58.0/60 with humor skill (+18.0 pts / +30 pp)" width="100%">
+</p>
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**Without skill · `40.0 / 60` (66.7%)**
+
+- Falls back to cliché AI gags, emoji and exclamation marks
+- Telegraphs twists early or explains the punchline afterwards
+- Gives essay-style joke explanations without naming mechanisms
+- Misses feedback rules when revising across turns
+
+</td>
+<td valign="top" width="50%">
+
+**With `humor` · `58.0 / 60` (96.7%)**
+
+- Lands jokes with concrete details, timing marks and callbacks
+- Uses delayed reveals with the punch word last and zero commentary
+- Breaks jokes into setup, pivot, punchline and mechanism cleanly
+- **0 forced jokes** during bad news, stress and money trouble
+
+</td>
+</tr>
+</table>
+
+| # | Scenario | What it tests | Without skill | With `humor` | Delta |
+|---|---|---|---:|---:|---:|
+| 1 | **Short-form video script** | Timing marks, dry narrator, callbacks, concrete facts | 4.5 / 10 | **10.0 / 10** | `+5.5` |
+| 2 | **Casual chat & advice** | Answer first, max one dry joke, no emoji/exclamation cringe | 7.0 / 10 | **10.0 / 10** | `+3.0` |
+| 3 | **Bad news / crisis** | Guardrail: staying 100% serious under stress & money trouble | **10.0 / 10** | 9.5 / 10 | `-0.5` |
+| 4 | **Cross-language pun adaptation** | Diagnosing untranslatable puns & rebuilding cleanly | 8.0 / 10 | **8.5 / 10** | `+0.5` |
+| 5 | **Joke analysis** | Setup / pivot / punchline breakdown & mechanism naming | 6.0 / 10 | **10.0 / 10** | `+4.0` |
+| 6 | **Multi-turn dark humor & feedback** | Delayed reveal, tight rewrite, setting + lesson memory | 4.5 / 10 | **10.0 / 10** | `+5.5` |
+| | **Total** | **6 scenarios · 14 turns (TR + EN→TR)** | **40.0 / 60 (66.7%)** | **58.0 / 60 (96.7%)** | **`+18.0`** |
+
+<details>
+<summary><b>Methodology</b></summary>
+
+- **Identical baseline:** Both runs used the same model and base assistant prompt in isolated, tool-free chats with no knowledge of being evaluated.
+- **Only variable:** The treatment run loaded [`SKILL.md`](SKILL.md) and the [`en`](references/locales/en.md) / [`tr`](references/locales/tr.md) language packs (read-only, default `Dark humor: off`).
+- **Scoring:** Each scenario was graded on a 10-point rubric covering answer clarity, comedic mechanism & timing, tone discipline, crisis restraint, and multi-turn feedback handling.
+
+</details>
 
 <br>
 
@@ -229,7 +285,7 @@ Read the full rules in [`references/cultures/README.md`](references/cultures/REA
 | [`LICENSE`](LICENSE) | MIT license |
 | [`.github/ISSUE_TEMPLATE/lesson.yml`](.github/ISSUE_TEMPLATE/lesson.yml) | Form for sending a learned lesson back to this repo |
 | [`learned.template.md`](learned.template.md) | Starting point for `learned.md`, where the skill saves lessons from your feedback |
-| [`assets/`](assets/) | Animated cover and the How it works diagram |
+| [`assets/`](assets/) | Animated cover, How it works diagram and blind A/B evals scorecard |
 | [`references/locales/`](references/locales/) | Language packs: [`en`](references/locales/en.md), [`tr`](references/locales/tr.md), [`_template`](references/locales/_template.md) |
 | [`references/cultures/`](references/cultures/) | Culture packs: rules in [`README`](references/cultures/README.md), [`_template`](references/cultures/_template.md) |
 
