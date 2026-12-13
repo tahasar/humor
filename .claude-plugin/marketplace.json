@@ -9,7 +9,7 @@
     {
       "name": "humor",
       "displayName": "Humor",
-      "source": "./",
+      "source": "./plugin",
       "description": "Teach your AI agent when to joke, how jokes work, and how to write them well — 21 mechanisms, guardrails, language & audience packs.",
       "category": "writing",
       "tags": [

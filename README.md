@@ -357,9 +357,11 @@ Read the full rules and layering guide in [`references/audiences/README.md`](ref
 | Path | What it is |
 |---|---|
 | [`SKILL.md`](SKILL.md) | Core skill, language-neutral (~12 KB; loads references on demand) |
-| [`.claude-plugin/`](.claude-plugin/) | Claude Code plugin & marketplace manifests ([`plugin.json`](.claude-plugin/plugin.json), [`marketplace.json`](.claude-plugin/marketplace.json)) |
+| [`.claude-plugin/`](.claude-plugin/) | Claude Code marketplace catalog ([`marketplace.json`](.claude-plugin/marketplace.json)) pointing to [`plugin/`](plugin/) |
+| [`plugin/`](plugin/) | Clean Claude Directory plugin bundle ([`plugin.json`](plugin/.claude-plugin/plugin.json), static [`icon.svg`](plugin/assets/icon.svg), auto-synced skill) |
+| [`scripts/`](scripts/) | Zero-dependency plugin sync & compliance validator ([`sync-plugin.mjs`](scripts/sync-plugin.mjs)) |
 | [`evals/`](evals/) | Reproducible blind A/B benchmark prompts ([`cases.json`](evals/cases.json)) and 10-point [`rubric.md`](evals/rubric.md) |
-| [`.github/`](.github/) | PR checklist and issue forms for lessons, language packs, and audience packs |
+| [`.github/`](.github/) | Auto-sync workflow, PR checklist, Discussions link, and issue forms |
 | [`learned.template.md`](learned.template.md) | Starting point for `learned.md`, where the skill saves lessons and settings |
 | [`assets/`](assets/) | Animated cover, How it works diagram and blind A/B evals scorecard |
 | [`references/patterns.md`](references/patterns.md) | Comic forms and reusable joke shapes (loaded on demand) |

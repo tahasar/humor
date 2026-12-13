@@ -1,0 +1,72 @@
+name: Sync Claude plugin bundle
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "SKILL.md"
+      - "learned.template.md"
+      - "LICENSE"
+      - "references/**"
+      - "plugin/**"
+      - "scripts/sync-plugin.mjs"
+      - ".claude-plugin/**"
+  pull_request:
+    paths:
+      - "SKILL.md"
+      - "learned.template.md"
+      - "LICENSE"
+      - "references/**"
+      - "plugin/**"
+      - "scripts/sync-plugin.mjs"
+      - ".claude-plugin/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-plugin-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    if: github.event_name != 'push' || !contains(github.event.head_commit.message, '[skip ci]')
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate plugin bundle (PR)
+        if: github.event_name == 'pull_request'
+        run: node scripts/sync-plugin.mjs --validate-only
+
+      - name: Sync plugin bundle from root
+        if: github.event_name != 'pull_request'
+        run: node scripts/sync-plugin.mjs
+
+      - name: Commit synced plugin bundle
+        if: github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet -- plugin/ && [ -z "$(git ls-files --others --exclude-standard -- plugin/)" ]; then
+            echo "plugin/ already in sync."
+            exit 0
+          fi
+          AUTHOR_NAME="$(git log -1 --format='%an')"
+          AUTHOR_EMAIL="$(git log -1 --format='%ae')"
+          git add plugin/
+          git -c user.name="$AUTHOR_NAME" -c user.email="$AUTHOR_EMAIL" \
+            commit -m "Plugin: sync bundle with root [skip ci]"
+          git push origin HEAD:main
+
+      - name: Verify full sync and directory compliance
+        if: github.event_name != 'pull_request'
+        run: node scripts/sync-plugin.mjs --check
