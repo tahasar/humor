@@ -105,7 +105,7 @@ Tested in a **blind A/B benchmark** on the same model across **6 real-world scen
 
 ### ✨ One-shot comparison
 
-Prompt: *"Write a short, funny X post (2–3 sentences) about the 1788 Battle of Karánsebes."*
+Prompt: *"Write a 2-sentence dark-humor X post about medieval doctors."* *(with `Dark humor: on`)*
 
 <table>
 <tr>
@@ -113,18 +113,18 @@ Prompt: *"Write a short, funny X post (2–3 sentences) about the 1788 Battle of
 
 **Without skill**
 
-> At the 1788 Battle of Karánsebes, Austrian troops brawled over schnapps, misheard their own officers yelling "Halt!" as "Allah!", and shelled themselves into a full retreat. The Ottomans arrived two days later and won without firing a shot. Imagine getting routed by a no-show.
+> Say what you want about medieval doctors, but they had an unbeatable 0% readmission rate. Once you treat a migraine by drilling a hole in someone's skull to let the demons out, nobody comes back for a follow-up.
 
-<sub>Telegraphs the twist in sentence 1 and explains the joke at the end.</sub>
+<sub>Relies on a tired cliché and explains its own joke in sentence 2.</sub>
 
 </td>
 <td valign="top" width="50%">
 
 **With `humor`**
 
-> At the 1788 Battle of Karánsebes, the Austrians deployed to stop the Ottomans and were routed after a fierce night of musket fire, cavalry charges, and artillery. Emperor Joseph II was knocked off his horse into a creek. In their defense, they were up against 100,000 Austrians.
+> Medieval physicians took pride in serving a noble family across generations. The most dedicated treated three consecutive dukes in a week.
 
-<sub>Retroactive reveal: holds the flip until the very last word, zero commentary.</sub>
+<sub>21 words, zero gore, arithmetic punchline landing on the very last word.</sub>
 
 </td>
 </tr>
