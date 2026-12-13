@@ -1,0 +1,28 @@
+name: Culture pack
+description: Propose a community humor style pack for references/cultures/
+title: "Add <Community> culture pack (references/cultures/<name>.md)"
+labels: ["culture-pack", "help wanted"]
+body:
+  - type: input
+    id: community
+    attributes:
+      label: Community name
+      description: Lowercase filename as the community names itself (e.g. yiddish.md, irish.md, anatolian.md).
+      placeholder: anatolian.md
+    validations:
+      required: true
+  - type: textarea
+    id: perspective
+    attributes:
+      label: Your connection & key traditions
+      description: Share whether you're from the community or know it closely, and outline the traditions, characters, and tone insiders use.
+      placeholder: Classic story forms, insider tone, themes...
+  - type: checkboxes
+    id: ground_rules
+    attributes:
+      label: Ground rules
+      options:
+        - label: Follows the one rule — describes how a community jokes, never jokes about a community
+          required: true
+        - label: Original examples only (nothing copied from books, shows, or websites)
+          required: true

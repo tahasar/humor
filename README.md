@@ -103,12 +103,39 @@ Tested in a **blind A/B benchmark** on the same model across **6 real-world scen
 | 6 | **Multi-turn dark humor & feedback** | Delayed reveal, tight rewrite, setting + lesson memory | 4.5 / 10 | **10.0 / 10** | `+5.5` |
 | | **Total** | **6 scenarios · 14 turns (TR + EN→TR)** | **40.0 / 60 (66.7%)** | **58.0 / 60 (96.7%)** | **`+18.0`** |
 
+### ✨ One-shot comparison
+
+Prompt: *"Write a short, funny X post (2–3 sentences) about the 1788 Battle of Karánsebes."*
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**Without skill**
+
+> At the 1788 Battle of Karánsebes, Austrian troops brawled over schnapps, misheard their own officers yelling "Halt!" as "Allah!", and shelled themselves into a full retreat. The Ottomans arrived two days later and won without firing a shot. Imagine getting routed by a no-show.
+
+<sub>Telegraphs the twist in sentence 1 and explains the joke at the end.</sub>
+
+</td>
+<td valign="top" width="50%">
+
+**With `humor`**
+
+> At the 1788 Battle of Karánsebes, the Austrians deployed to stop the Ottomans and were routed after a fierce night of musket fire, cavalry charges, and artillery. Emperor Joseph II was knocked off his horse into a creek. In their defense, they were up against 100,000 Austrians.
+
+<sub>Retroactive reveal: holds the flip until the very last word, zero commentary.</sub>
+
+</td>
+</tr>
+</table>
+
 <details>
-<summary><b>Methodology</b></summary>
+<summary><b>Methodology & reproducible suite</b></summary>
 
 - **Identical baseline:** Both runs used the same model and base assistant prompt in isolated, tool-free chats with no knowledge of being evaluated.
 - **Only variable:** The treatment run loaded [`SKILL.md`](SKILL.md) and the [`en`](references/locales/en.md) / [`tr`](references/locales/tr.md) language packs (read-only, default `Dark humor: off`).
-- **Scoring:** Each scenario was graded on a 10-point rubric covering answer clarity, comedic mechanism & timing, tone discipline, crisis restraint, and multi-turn feedback handling.
+- **Run it yourself:** Prompts and scoring criteria live in [`evals/cases.json`](evals/cases.json) and [`evals/rubric.md`](evals/rubric.md).
 
 </details>
 
@@ -152,11 +179,12 @@ In Claude Code you can also call it by name: `/humor`.
 
 ### 🎚️ Settings
 
-Change these in plain words ("dark humor on", "send lessons without asking"). The skill saves them in `learned.md`.
+Change these in plain words ("dark humor on", "be more playful", "send lessons without asking"). The skill saves them in `learned.md`.
 
 | Setting | Options | Default |
 |---|---|---|
 | Dark humor | `off` · `mild` · `on` | `off` |
+| Style | `dry` · `playful` · `absurd` | `dry` |
 | Auto-send lessons | `ask` · `yes` · `no` | `ask` |
 
 Even with dark humor `on`, the skill never jokes about suicide, abuse, real private people or someone grieving right now.
@@ -168,17 +196,30 @@ Even with dark humor `on`, the skill never jokes about suicide, abuse, real priv
 ## ⚙️ Install
 
 <details open>
-<summary><b>Claude Code</b>: personal, all projects</summary>
+<summary><b>One command</b> (Claude Code, Codex, Cursor, OpenCode &amp; 75+ agents via <code>skills.sh</code>)</summary>
 
 ```bash
-git clone https://github.com/tahasar/humor ~/.claude/skills/humor
+npx skills add tahasar/humor
 ```
 </details>
 
 <details>
-<summary><b>Claude Code</b>: one project only</summary>
+<summary><b>Claude Code plugin</b></summary>
+
+```text
+/plugin marketplace add tahasar/humor
+/plugin install humor@humor
+```
+</details>
+
+<details>
+<summary><b>Claude Code (git clone)</b>: personal or single project</summary>
 
 ```bash
+# Personal (all projects)
+git clone https://github.com/tahasar/humor ~/.claude/skills/humor
+
+# One project only
 git clone https://github.com/tahasar/humor .claude/skills/humor
 ```
 </details>
@@ -283,15 +324,17 @@ Read the full rules in [`references/cultures/README.md`](references/cultures/REA
 
 | Path | What it is |
 |---|---|
-| [`SKILL.md`](SKILL.md) | Core skill, language-neutral (~9 KB; loads references on demand) |
-| [`LICENSE`](LICENSE) | MIT license |
-| [`.github/ISSUE_TEMPLATE/lesson.yml`](.github/ISSUE_TEMPLATE/lesson.yml) | Form for sending a learned lesson back to this repo |
-| [`learned.template.md`](learned.template.md) | Starting point for `learned.md`, where the skill saves lessons from your feedback |
+| [`SKILL.md`](SKILL.md) | Core skill, language-neutral (~9.4 KB; loads references on demand) |
+| [`.claude-plugin/`](.claude-plugin/) | Claude Code plugin & marketplace manifests ([`plugin.json`](.claude-plugin/plugin.json), [`marketplace.json`](.claude-plugin/marketplace.json)) |
+| [`evals/`](evals/) | Reproducible blind A/B benchmark prompts ([`cases.json`](evals/cases.json)) and 10-point [`rubric.md`](evals/rubric.md) |
+| [`.github/`](.github/) | PR checklist and issue forms for lessons, language packs, and culture packs |
+| [`learned.template.md`](learned.template.md) | Starting point for `learned.md`, where the skill saves lessons and settings |
 | [`assets/`](assets/) | Animated cover, How it works diagram and blind A/B evals scorecard |
 | [`references/patterns.md`](references/patterns.md) | Reusable comedic structures and patterns (loaded on demand) |
 | [`references/learning.md`](references/learning.md) | Feedback storage and opt-in upstream lesson workflow (loaded on demand) |
 | [`references/locales/`](references/locales/) | Language packs: [`en`](references/locales/en.md), [`tr`](references/locales/tr.md), [`_template`](references/locales/_template.md) |
 | [`references/cultures/`](references/cultures/) | Culture packs: rules in [`README`](references/cultures/README.md), [`_template`](references/cultures/_template.md) |
+| [`LICENSE`](LICENSE) | MIT license |
 
 <br>
 

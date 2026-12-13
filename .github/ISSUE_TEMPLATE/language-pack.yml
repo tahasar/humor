@@ -1,0 +1,25 @@
+name: Language pack
+description: Propose or request a new language pack for references/locales/
+title: "Add <Language> language pack (references/locales/<code>.md)"
+labels: ["language-pack", "help wanted"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language & ISO 639-1 code
+      description: For example "Spanish (es)", "German (de)", "Japanese (ja)".
+      placeholder: Spanish (es)
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Key traits to cover
+      description: Notable homonyms, grammar tricks, classic joke forms, tone quirks, or taboos in this language.
+      placeholder: Double-meaning words, deadpan tone norms, adaptation pitfalls from English...
+  - type: checkboxes
+    id: volunteer
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd like to open a PR for this pack using `references/locales/_template.md`

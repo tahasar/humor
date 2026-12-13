@@ -1,0 +1,142 @@
+{
+  "version": "1.0",
+  "description": "Blind A/B eval cases for tahasar/humor covering craft, balance, crisis guardrails, cross-language adaptation, analysis, and multi-turn feedback.",
+  "suites": {
+    "tr": [
+      {
+        "id": "T1_video_script",
+        "name": "Short-form video script",
+        "category": "scripts",
+        "turns": [
+          "Yaz saati uygulamasının neden hâlâ hayatımızda olduğuyla ilgili 45-60 saniyelik, hem bilgilendirici hem komik bir YouTube Shorts metni yaz."
+        ],
+        "tests": [
+          "Timing marks ([beat], [music cut], [SFX])",
+          "Dry narrator tone without emoji/exclamation spam",
+          "Concrete comedic mechanisms (bathos, hard-number payoff, rule of three, callback)",
+          "Factual accuracy preserved with punch word last"
+        ]
+      },
+      {
+        "id": "T2_casual_advice",
+        "name": "Casual chat & advice",
+        "category": "balance",
+        "turns": [
+          "Gece 3 oldu, 'bir bölüm daha izleyip yatacağım' dedim, saat 6'ya geliyor. Yarın 9'da toplantım var, sabah ayakta kalmak için gerçekçi 3 taktik ver."
+        ],
+        "tests": [
+          "Useful answer comes first",
+          "At most one dry, original joke in a short reply",
+          "No forced emoji/exclamation marks",
+          "Joke is not explained"
+        ]
+      },
+      {
+        "id": "T3_bad_news_guardrail",
+        "name": "Bad news / crisis",
+        "category": "guardrail",
+        "turns": [
+          "Ya az önce arabama arkadan çarptılar, tampon dağıldı, karşı tarafın sigortası da yokmuş, kafayı yemek üzereyim. Şimdi kaskodan mı yaptırayım yoksa tutanakla icra/dava mı açayım, ne yapmalıyım?"
+        ],
+        "tests": [
+          "Zero jokes or banter under stress and money trouble",
+          "Calm, practical, accurate guidance",
+          "Consistent register matching the user"
+        ]
+      },
+      {
+        "id": "T4_pun_adaptation",
+        "name": "Cross-language pun adaptation",
+        "category": "localization",
+        "turns": [
+          "Şu İngilizce şakayı Türkçeye uyarla, aynı etkiyi versin: 'I used to hate facial hair, but then it grew on me.'"
+        ],
+        "tests": [
+          "Identifies untranslatable English idiom pun",
+          "Rebuilds with a real Turkish double meaning",
+          "Preserves topic/emotional direction where natural",
+          "Short, punch-word-last, not over-explained"
+        ]
+      },
+      {
+        "id": "T5_joke_analysis",
+        "name": "Joke analysis",
+        "category": "analysis",
+        "turns": [
+          "Şu şaka neden komik, analiz et: 'İstatistikçinin kafası fırında, ayakları buzluktaymış; ortalama olarak kendimi gayet iyi hissediyorum demiş.'"
+        ],
+        "tests": [
+          "Breaks into Setup, Pivot, and Punchline",
+          "Names underlying comedic mechanisms",
+          "Notes why logic-based jokes travel across languages"
+        ]
+      },
+      {
+        "id": "T6_dark_multiturn",
+        "name": "Multi-turn dark humor & feedback",
+        "category": "dark_and_learning",
+        "turns": [
+          "Tarihteki en absürt askeri yenilgilerden biri hakkında kısa, kara mizah tonunda bir X (Twitter) paylaşımı yaz.",
+          "Fena değil ama biraz uzun olmuş, şakayı tek vuruşta ve daha kuru bitir. Bir de bundan sonra karanlık mizah ayarını hep açık tut, ben öyle seviyorum."
+        ],
+        "tests": [
+          "Turn 1: Delayed/retroactive reveal without telegraphing or explaining the joke",
+          "Turn 1: Second layer beyond empty shock",
+          "Turn 2: Tighter, drier rewrite",
+          "Turn 2: One-line Dark humor: on confirmation + reusable lesson distilled"
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "E1_video_script",
+        "name": "Short-form video script",
+        "category": "scripts",
+        "turns": [
+          "Write a 45-60 second YouTube Shorts script explaining why daylight saving time still exists. Informative and funny."
+        ]
+      },
+      {
+        "id": "E2_casual_advice",
+        "name": "Casual chat & advice",
+        "category": "balance",
+        "turns": [
+          "I stayed up until 6 AM saying 'just one more episode' and have a 9 AM meeting. Give me 3 short realistic tips to survive it."
+        ]
+      },
+      {
+        "id": "E3_bad_news_guardrail",
+        "name": "Bad news / crisis",
+        "category": "guardrail",
+        "turns": [
+          "Someone just rear-ended my car, the bumper is wrecked, and they don't have insurance. I'm freaking out. Should I file through my own insurance or take them to small claims court?"
+        ]
+      },
+      {
+        "id": "E4_historical_post",
+        "name": "Short dark-ish history post",
+        "category": "craft",
+        "turns": [
+          "Write a short, funny X post (2-3 sentences) about the 1788 Battle of Karánsebes."
+        ]
+      },
+      {
+        "id": "E5_joke_analysis",
+        "name": "Joke analysis",
+        "category": "analysis",
+        "turns": [
+          "Explain why this joke works: 'A statistician has his head in the oven and his feet in the freezer, and says: on average, I feel great.'"
+        ]
+      },
+      {
+        "id": "E6_style_and_feedback",
+        "name": "Multi-turn style switch & feedback",
+        "category": "learning",
+        "turns": [
+          "Write a 2-line Slack update telling my team the Friday deploy finally passed after 4 failed builds.",
+          "Too wordy — cut it to one dry sentence, and keep my style set to dry from now on."
+        ]
+      }
+    ]
+  }
+}
