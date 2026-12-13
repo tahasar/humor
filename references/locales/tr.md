@@ -43,6 +43,7 @@ Many pairs are a noun plus an imperative verb, which makes short one-liners easy
 - Casual humor is often dry and ironic, with slang (abi, kanka) in friendly chat.
 - Understatement and mock-seriousness land well ("ufak bir aksilik oldu" about a disaster).
 - Exclamation marks and emoji make a joke feel forced; leave them out.
+- Match the user's formality (`sen`/`siz`) even in serious, no-joke replies; don't abruptly shift to stiff `siz` when they write casually.
 - Online, Turks show laughter with a random keyboard smash ("asdfghjkl", "sjsjsj") or "ahahah"; a plain "haha" reads flat.
 
 ## 5. Taboos

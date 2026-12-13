@@ -161,6 +161,8 @@ Change these in plain words ("dark humor on", "send lessons without asking"). Th
 
 Even with dark humor `on`, the skill never jokes about suicide, abuse, real private people or someone grieving right now.
 
+**Privacy:** Nothing is ever sent to GitHub without your explicit approval, and names, private details or your own jokes are never included.
+
 <br>
 
 ## ⚙️ Install
@@ -188,9 +190,9 @@ Download the repo as a ZIP and add it as a skill in your settings.
 </details>
 
 <details>
-<summary><b>Other agents</b></summary>
+<summary><b>Other agents (Codex, Cursor, Windsurf, Antigravity, ...)</b></summary>
 
-Any tool that reads `SKILL.md` files can use it. Point it at the folder.
+Any tool that reads the `SKILL.md` format can use it. Clone the repo and point your agent's skills directory at this folder.
 </details>
 
 <br>
@@ -281,11 +283,13 @@ Read the full rules in [`references/cultures/README.md`](references/cultures/REA
 
 | Path | What it is |
 |---|---|
-| [`SKILL.md`](SKILL.md) | Core skill, language-neutral |
+| [`SKILL.md`](SKILL.md) | Core skill, language-neutral (~9 KB; loads references on demand) |
 | [`LICENSE`](LICENSE) | MIT license |
 | [`.github/ISSUE_TEMPLATE/lesson.yml`](.github/ISSUE_TEMPLATE/lesson.yml) | Form for sending a learned lesson back to this repo |
 | [`learned.template.md`](learned.template.md) | Starting point for `learned.md`, where the skill saves lessons from your feedback |
 | [`assets/`](assets/) | Animated cover, How it works diagram and blind A/B evals scorecard |
+| [`references/patterns.md`](references/patterns.md) | Reusable comedic structures and patterns (loaded on demand) |
+| [`references/learning.md`](references/learning.md) | Feedback storage and opt-in upstream lesson workflow (loaded on demand) |
 | [`references/locales/`](references/locales/) | Language packs: [`en`](references/locales/en.md), [`tr`](references/locales/tr.md), [`_template`](references/locales/_template.md) |
 | [`references/cultures/`](references/cultures/) | Culture packs: rules in [`README`](references/cultures/README.md), [`_template`](references/cultures/_template.md) |
 
