@@ -25,7 +25,8 @@
   <a href="#%EF%B8%8F-install">Install</a> ·
   <a href="#-mechanisms">Mechanisms</a> ·
   <a href="#-packs">Packs</a> ·
-  <a href="#-contributing">Contributing</a>
+  <a href="#-contributing">Contributing</a> ·
+  <a href="https://github.com/tahasar/humor/discussions">Discussions</a>
 </p>
 
 <br>
@@ -374,11 +375,12 @@ Read the full rules and layering guide in [`references/audiences/README.md`](ref
 
 New language and audience packs are the most useful contribution — check open [`good first issue`s](https://github.com/tahasar/humor/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to jump right in.
 
-| I want to add... | Start here |
+| I want to... | Start here |
 |---|---|
-| A language | [`references/locales/_template.md`](references/locales/_template.md) |
-| A regional or group audience | [`references/audiences/_template.md`](references/audiences/_template.md) |
-| A fix to the core skill | Open an issue first |
+| Talk about what's funny, share hits & misses, or brainstorm packs | [GitHub Discussions](https://github.com/tahasar/humor/discussions) |
+| Add a language pack | [`references/locales/_template.md`](references/locales/_template.md) |
+| Add a regional or group audience pack | [`references/audiences/_template.md`](references/audiences/_template.md) |
+| Fix or improve the core skill | Open an [issue](https://github.com/tahasar/humor/issues) first |
 
 Ground rules for every pull request:
 
