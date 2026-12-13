@@ -120,7 +120,7 @@ Before translating or adapting any joke:
 2. If it travels: translate the idea, re-tune wording, and swap cultural references for local ones.
 3. If it lives in one word: look for a target-language word with the same double meaning; if none fits, write a new joke with the same mechanism. Preserve the original topic and emotional direction when possible; shift only if no natural target equivalent exists.
 
-Load the language pack in `references/locales/` for the language you write in (if one exists). Load a culture pack in `references/cultures/` only when writing for or in the style of that community — never to make jokes *about* a community.
+Load the language pack in `references/locales/` for the language you write in (if one exists). When writing for a specific audience, layer **1–2 (at most 3)** audience packs from `references/audiences/` (`regions/` and/or `groups/`) — broad + narrow or intersecting lenses (narrow overrides broad on conflicts). Use them to match insider style, never to joke *about* a group.
 
 Diagnosing misses: **pure pun** → drop for global audiences; **missing cultural knowledge** → add one setup line or caption; **tone/register irony** → shorten the quote or make the irony plain in one narrator line. Test: translate + add one line of context; if it works, the gap was cultural, otherwise linguistic.
 

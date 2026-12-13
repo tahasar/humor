@@ -1,0 +1,38 @@
+name: Audience pack
+description: Propose a regional or group audience pack for references/audiences/
+title: "Add <Audience> pack (references/audiences/<regions|groups>/<name>.md)"
+labels: ["audience-pack", "help wanted"]
+body:
+  - type: dropdown
+    id: bucket
+    attributes:
+      label: Pack folder
+      description: Regional/cultural audience or workplace/community group?
+      options:
+        - regions/ (broad or narrow regional/cultural audience)
+        - groups/ (workplace, profession, life stage, or community)
+    validations:
+      required: true
+  - type: input
+    id: audience
+    attributes:
+      label: Audience name & filename
+      description: Lowercase filename as the audience names itself (e.g. regions/bavarian.md, groups/students.md).
+      placeholder: regions/bavarian.md
+    validations:
+      required: true
+  - type: textarea
+    id: perspective
+    attributes:
+      label: Your connection & key traits
+      description: Share whether you're part of this audience or know it closely, what it layers well with, and its tone, rituals, and themes.
+      placeholder: Scope (broad/narrow/group), shared stage, tone, mechanisms...
+  - type: checkboxes
+    id: ground_rules
+    attributes:
+      label: Ground rules
+      options:
+        - label: Follows the one rule — describes how an audience jokes among itself, never jokes about an audience
+          required: true
+        - label: Original examples only (nothing copied from books, shows, or websites)
+          required: true

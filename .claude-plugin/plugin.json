@@ -2,7 +2,7 @@
   "name": "humor",
   "displayName": "Humor",
   "version": "1.0.0",
-  "description": "Teach your AI agent when to joke, how jokes work, and how to write them well — 15 mechanisms, guardrails, and language packs.",
+  "description": "Teach your AI agent when to joke, how jokes work, and how to write them well — 15 mechanisms, guardrails, language & audience packs.",
   "author": {
     "name": "Taha Asar",
     "url": "https://github.com/tahasar"

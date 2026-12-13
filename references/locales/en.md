@@ -41,9 +41,9 @@ Tip: when a joke needs a pun, start from the topic's vocabulary and look for wor
 
 ## 4. Tone
 
-- Dry understatement and deadpan are widely loved (especially in British humor).
-- American humor tends to be faster and more exaggerated; British humor more ironic and self-deprecating.
+- Dry understatement and deadpan travel reliably across English-speaking audiences.
 - Sarcasm reads poorly in text without context; make it obvious or skip it.
+- For regional flavor (British understatement, American stand-up pace, etc.), layer an audience pack from `references/audiences/regions/`.
 
 ## 5. Taboos
 

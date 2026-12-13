@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/license-MIT-ffb347?style=flat-square" alt="MIT license">
   <img src="https://img.shields.io/badge/type-Agent%20Skill-ff5e8a?style=flat-square" alt="Agent Skill">
   <img src="https://img.shields.io/badge/mechanisms-15-ff8a6a?style=flat-square" alt="15 mechanisms">
-  <img src="https://img.shields.io/badge/language%20packs-EN%20·%20TR-8f80a8?style=flat-square" alt="Language packs">
+  <img src="https://img.shields.io/badge/packs-2%20lang%20·%205%20audiences-8f80a8?style=flat-square" alt="2 language packs, 5 audience packs">
   <img src="https://img.shields.io/badge/evals-58%2F60%20(%2B30%20pp)-5ec4b6?style=flat-square" alt="Evals: 58/60 (+30 pp)">
   <img src="https://img.shields.io/badge/PRs-welcome-6fcf97?style=flat-square" alt="PRs welcome">
 </p>
@@ -175,6 +175,10 @@ This joke works in English. Adapt it for a Turkish audience.
 Why is this joke funny? Explain the mechanism.
 ```
 
+```text
+Write a 2-line Slack update about a 45-minute meeting that could have been an email. British office tone.
+```
+
 In Claude Code you can also call it by name: `/humor`.
 
 ### 🎚️ Settings
@@ -294,11 +298,12 @@ Jokes that live in **logic** travel across languages. Jokes that live in **one w
 
 ## 🧩 Packs
 
-The core skill works on its own. Packs add local knowledge and load only when needed.
+The core skill works on its own. Packs load only when needed and split cleanly into two layers:
+
+- **Language packs** (`references/locales/`) — **how jokes are built in a language:** wordplay, grammar tricks, translation pitfalls.
+- **Audience packs** (`references/audiences/`) — **what a specific audience laughs at:** tone, shared rituals, pacing, and insider references.
 
 ### 🌍 Language packs
-
-How humor works in a **language**: word play, grammar tricks, joke forms, tone, taboos.
 
 | Language | File | Status |
 |---|---|---|
@@ -306,17 +311,36 @@ How humor works in a **language**: word play, grammar tricks, joke forms, tone, 
 | 🇹🇷 Turkish | [`tr.md`](references/locales/tr.md) | ✅ Available |
 | 🌐 Yours | [`_template.md`](references/locales/_template.md) | 🙌 Contributions welcome |
 
-### 🎭 Culture packs
+### 🎭 Audience packs
 
-How a **community** jokes among itself: its traditions, classic characters, style and tone.
+Real audiences overlap like a Venn diagram, not a rigid tree. Agents can **layer 1–2 (at most 3) packs** at once — broad + narrow (e.g. `european` + `bavarian`, where narrow overrides broad) or intersecting groups (e.g. `en` + `british` + `office`, or `tr` + `anatolian` + `developers`).
 
-> **The one rule:** describe how a community jokes, never jokes *about* a community.
+> **The one rule:** describe how an audience jokes among itself, never jokes *about* an audience.
 
-| Community | File | Status |
-|---|---|---|
-| 🌐 Yours | [`_template.md`](references/cultures/_template.md) | 🙌 Contributions welcome |
+<table>
+<tr>
+<td valign="top" width="50%">
 
-Read the full rules in [`references/cultures/README.md`](references/cultures/README.md).
+**🗺️ Regions** (`references/audiences/regions/`)
+
+- [`anatolian.md`](references/audiences/regions/anatolian.md) — calm counter-logic, hospitality rituals, polite-surface irony
+- [`british.md`](references/audiences/regions/british.md) — dry understatement, self-deprecation, weaponized politeness
+- [`russian.md`](references/audiences/regions/russian.md) — stoic deadpan, bureaucratic irony, kitchen-table absurdism
+
+</td>
+<td valign="top" width="50%">
+
+**👥 Groups** (`references/audiences/groups/`) *(language-agnostic)*
+
+- [`developers.md`](references/audiences/groups/developers.md) — legacy code archaeology, incident-report deadpan, production reality
+- [`office.md`](references/audiences/groups/office.md) — calendar Tetris, corporate-speak literalism, sync meetings about syncs
+- [`_template.md`](references/audiences/_template.md) — add yours (`students`, `parents`, `bavarian`, ...)
+
+</td>
+</tr>
+</table>
+
+Read the full rules and layering guide in [`references/audiences/README.md`](references/audiences/README.md).
 
 <br>
 
@@ -324,28 +348,28 @@ Read the full rules in [`references/cultures/README.md`](references/cultures/REA
 
 | Path | What it is |
 |---|---|
-| [`SKILL.md`](SKILL.md) | Core skill, language-neutral (~9.4 KB; loads references on demand) |
+| [`SKILL.md`](SKILL.md) | Core skill, language-neutral (~9.5 KB; loads references on demand) |
 | [`.claude-plugin/`](.claude-plugin/) | Claude Code plugin & marketplace manifests ([`plugin.json`](.claude-plugin/plugin.json), [`marketplace.json`](.claude-plugin/marketplace.json)) |
 | [`evals/`](evals/) | Reproducible blind A/B benchmark prompts ([`cases.json`](evals/cases.json)) and 10-point [`rubric.md`](evals/rubric.md) |
-| [`.github/`](.github/) | PR checklist and issue forms for lessons, language packs, and culture packs |
+| [`.github/`](.github/) | PR checklist and issue forms for lessons, language packs, and audience packs |
 | [`learned.template.md`](learned.template.md) | Starting point for `learned.md`, where the skill saves lessons and settings |
 | [`assets/`](assets/) | Animated cover, How it works diagram and blind A/B evals scorecard |
 | [`references/patterns.md`](references/patterns.md) | Reusable comedic structures and patterns (loaded on demand) |
 | [`references/learning.md`](references/learning.md) | Feedback storage and opt-in upstream lesson workflow (loaded on demand) |
 | [`references/locales/`](references/locales/) | Language packs: [`en`](references/locales/en.md), [`tr`](references/locales/tr.md), [`_template`](references/locales/_template.md) |
-| [`references/cultures/`](references/cultures/) | Culture packs: rules in [`README`](references/cultures/README.md), [`_template`](references/cultures/_template.md) |
+| [`references/audiences/`](references/audiences/) | Composable audience packs: [`regions/`](references/audiences/regions/), [`groups/`](references/audiences/groups/), [`README`](references/audiences/README.md), [`_template`](references/audiences/_template.md) |
 | [`LICENSE`](LICENSE) | MIT license |
 
 <br>
 
 ## 🤝 Contributing
 
-New packs are the most useful contribution.
+New language and audience packs are the most useful contribution — check open [`good first issue`s](https://github.com/tahasar/humor/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to jump right in.
 
 | I want to add... | Start here |
 |---|---|
 | A language | [`references/locales/_template.md`](references/locales/_template.md) |
-| A community's humor tradition | [`references/cultures/_template.md`](references/cultures/_template.md) |
+| A regional or group audience | [`references/audiences/_template.md`](references/audiences/_template.md) |
 | A fix to the core skill | Open an issue first |
 
 Ground rules for every pull request:

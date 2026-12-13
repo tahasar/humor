@@ -1,6 +1,6 @@
 {
   "name": "humor",
-  "description": "An Agent Skill for funnier, safer AI writing — 15 humor mechanisms, guardrails, and language packs.",
+  "description": "An Agent Skill for funnier, safer AI writing — 15 humor mechanisms, guardrails, language & audience packs.",
   "owner": {
     "name": "Taha Asar",
     "url": "https://github.com/tahasar"
@@ -10,7 +10,7 @@
       "name": "humor",
       "displayName": "Humor",
       "source": "./",
-      "description": "Teach your AI agent when to joke, how jokes work, and how to write them well — 15 mechanisms, guardrails, and language packs.",
+      "description": "Teach your AI agent when to joke, how jokes work, and how to write them well — 15 mechanisms, guardrails, language & audience packs.",
       "category": "writing",
       "tags": [
         "humor",
