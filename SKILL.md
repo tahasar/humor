@@ -155,8 +155,12 @@ Before sending, check:
 
 ## 8. Learning from feedback
 
-Before writing jokes, read `learned.md` next to this file if it exists — its lessons override general rules above.
+**Where `learned.md` lives** (everywhere this skill says `learned.md`):
+- Plugin install: `${CLAUDE_PLUGIN_DATA}/learned.md`. This folder survives plugin updates; the skill folder does not.
+- If that path still shows a literal `${...}` placeholder, this is not a plugin install: use `learned.md` next to this file.
+
+Before writing jokes, read `learned.md` if it exists — its lessons override general rules above.
 
 Notice user feedback automatically (ratings, laughter/flat reactions, rewrites, "I don't get it") and distill it into a 1–2 line generic lesson about the mechanism (never topic-specific, never private details). Save it to `learned.md` (or memory if read-only) and confirm in at most one short line.
 
-When updating `learned.md`, maintaining file health, or offering to send a lesson that held up twice upstream (never without explicit user approval), read `references/learning.md`.
+When updating `learned.md`, maintaining file health, or offering to share a lesson that held up twice upstream (ask every time; never send without a yes to that exact text), read `references/learning.md`.

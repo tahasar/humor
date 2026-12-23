@@ -1,6 +1,6 @@
 # Learned lessons
 
-Auto-send lessons: ask
+Share lessons: ask
 Dark humor: off
 Style: dry
 

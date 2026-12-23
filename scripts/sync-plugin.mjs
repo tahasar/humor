@@ -8,10 +8,12 @@
  *   node scripts/sync-plugin.mjs                # sync root -> plugin/ and validate
  *   node scripts/sync-plugin.mjs --check        # verify parity and validate
  *   node scripts/sync-plugin.mjs --validate-only # validate plugin/ rules only (PR CI)
+ *   node scripts/sync-plugin.mjs --warn-version <git-ref> # warn if shipped files changed since <git-ref> without a version bump
  */
 
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -221,6 +223,36 @@ function validatePluginBundle() {
   }
 
   return errors;
+}
+
+const SHIPPED_PATHS = ["SKILL.md", "learned.template.md", "LICENSE", "references", "plugin"];
+const MANIFEST_REL = "plugin/.claude-plugin/plugin.json";
+
+// Installed plugins stay on their cached copy until the version string changes.
+function warnVersion(baseRef) {
+  if (!baseRef) throw new Error("--warn-version needs a git ref to compare with");
+  const git = (...args) => execFileSync("git", args, { cwd: ROOT, encoding: "utf8" });
+  const changed = git("diff", "--name-only", baseRef, "--", ...SHIPPED_PATHS).trim();
+  if (!changed) {
+    console.log("OK: no shipped files changed.");
+    return;
+  }
+  const before = JSON.parse(git("show", `${baseRef}:${MANIFEST_REL}`)).version;
+  const after = JSON.parse(fs.readFileSync(path.join(ROOT, MANIFEST_REL), "utf8")).version;
+  if (before === after) {
+    console.log(
+      `::warning file=${MANIFEST_REL}::Shipped files changed but version is still ${after}. ` +
+        "Installed users won't get this change until the version is raised."
+    );
+  } else {
+    console.log(`OK: version changed ${before} -> ${after}.`);
+  }
+}
+
+const warnIdx = process.argv.indexOf("--warn-version");
+if (warnIdx !== -1) {
+  warnVersion(process.argv[warnIdx + 1]);
+  process.exit(0);
 }
 
 const diffs = VALIDATE_ONLY ? [] : syncOrCheck();
