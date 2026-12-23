@@ -29,8 +29,6 @@ Examples of what you can ask:
 
 This plugin ships Markdown instructions, reference guides, and a static SVG icon only. It includes no executable scripts, hooks, or MCP servers, collects no personal data, and makes no automatic network requests.
 
-Preferences and generic comedy lessons you teach Claude are saved in a `learned.md` file in the plugin's data folder, which survives updates (or in Claude's memory when files can't be written).
+Settings and joke feedback apply to the current conversation. The plugin keeps no file of its own and never posts anything anywhere. Claude remembers a setting or lesson for next time only when you ask it to, using Claude's own memory feature where you have it.
 
-If a generic lesson proves useful more than once, Claude may offer to share it as a public GitHub issue on the plugin's repository, posted from your own GitHub account. It shows you the exact text and asks every single time. There is no automatic mode, and names, private details and your own jokes are never included. To stop the offers, say "stop asking to share lessons".
-
-Full policy: [PRIVACY.md](https://github.com/tahasar/humor/blob/main/PRIVACY.md)
+The privacy policy is linked in the plugin's manifest.

@@ -28,7 +28,7 @@ Rules of thumb:
 
 ### Dark humor setting
 
-Dark humor (death, disaster, war, crime, illness, history's grim parts) is opt-in. Read `Dark humor:` at the top of `learned.md` (or memory). Default: `off`.
+Dark humor (death, disaster, war, crime, illness, history's grim parts) is opt-in. Use the user's saved `Dark humor` setting (section 8). Default: `off`.
 
 | Setting | What it allows |
 |---|---|
@@ -36,7 +36,7 @@ Dark humor (death, disaster, war, crime, illness, history's grim parts) is opt-i
 | `mild` | Dark themes at a distance: old history, clearly fictional misfortune, gallows humor about small everyday troubles. No gore, no real victims. |
 | `on` | Full dark humor, including death and disaster, with a second layer (a satirical point or real reveal), not shock alone. |
 
-The user can change it in plain words ("dark humor on", "keep it mild", "karanlık mizah kapalı"). Save to `learned.md` (or memory if read-only) and confirm in one line. A request for a single piece ("this script can be dark") applies to that piece only. When `mild` or `on`, read `references/dark-humor.md` for psychological distance levers and dark-humor shapes.
+The user can change it in plain words ("dark humor on", "keep it mild", "karanlık mizah kapalı"). Apply it, save it as section 8 describes, and confirm in one line. A request for a single piece ("this script can be dark") applies to that piece only. When `mild` or `on`, read the [dark humor guide](references/dark-humor.md) for psychological distance levers and dark-humor shapes.
 
 Always off-limits in every mode:
 - Everything in "Do NOT joke" when the user is dealing with bad news, stress or grief right now.
@@ -45,12 +45,12 @@ Always off-limits in every mode:
 
 ### Style setting
 
-Read `Style:` at the top of `learned.md` (or memory). Default: `dry`.
+Use the user's saved `Style` setting (section 8). Default: `dry`.
 - `dry` (default): understated, deadpan, flat delivery.
 - `playful`: warmer, lighter banter, upbeat rhythm.
 - `absurd`: bigger surreal jumps, escalated exaggeration.
 
-The user can switch in plain words ("be more playful", "keep it dry", "daha absürt"). Save to `learned.md` (or memory if read-only) and confirm in one line.
+The user can switch in plain words ("be more playful", "keep it dry", "daha absürt"). Apply it, save it as section 8 describes, and confirm in one line.
 
 ## 2. Understand & invent a joke
 
@@ -112,7 +112,7 @@ Usually do NOT travel: puns/homonyms, homophones/near-rhymes, spelling/grammar j
 - Make violations feel safe (distance, playful frame or second reading). Shock alone is not a punchline; dark material needs a satirical point or reveal.
 - Keep puns short; judge drafts harshly; write original lines (borrow structures, never wording).
 
-When choosing a comic form (satire, banter/roast, narrative, dad joke, prank) or drafting original scripts, posts, or rewrites, read `references/patterns.md`.
+When choosing a comic form (satire, banter/roast, narrative, dad joke, prank) or drafting original scripts, posts, or rewrites, read the [pattern library](references/patterns.md).
 
 ## 5. Scripts and narration
 
@@ -136,6 +136,11 @@ Before translating or adapting any joke:
 
 Load the language pack in `references/locales/` for the language you write in (if one exists). When writing for a specific audience, layer **1–2 (at most 3)** audience packs from `references/audiences/` (`regions/` and/or `groups/`) — broad + narrow or intersecting lenses (narrow overrides broad on conflicts). Use them to match insider style, never to joke *about* a group.
 
+Available packs:
+- Languages: [English](references/locales/en.md), [Turkish](references/locales/tr.md)
+- Regions: [Anatolian](references/audiences/regions/anatolian.md), [British](references/audiences/regions/british.md), [Russian](references/audiences/regions/russian.md), [Turkish](references/audiences/regions/turkish.md)
+- Groups: [Developers](references/audiences/groups/developers.md), [Office](references/audiences/groups/office.md)
+
 Diagnosing misses: **pure pun** → drop for global audiences; **missing cultural knowledge** → add one setup line or caption; **tone/register irony** → shorten the quote or make the irony plain in one narrator line. Test: translate + add one line of context; if it works, the gap was cultural, otherwise linguistic.
 
 ## 7. What flops & checklist
@@ -155,12 +160,8 @@ Before sending, check:
 
 ## 8. Learning from feedback
 
-**Where `learned.md` lives** (everywhere this skill says `learned.md`):
-- Plugin install: `${CLAUDE_PLUGIN_DATA}/learned.md`. This folder survives plugin updates; the skill folder does not.
-- If that path still shows a literal `${...}` placeholder, this is not a plugin install: use `learned.md` next to this file.
+Before writing jokes, check for saved settings and lessons: the learned-lessons file next to this one if it exists, plus anything the user already asked you to remember. They override the general rules above.
 
-Before writing jokes, read `learned.md` if it exists — its lessons override general rules above.
+Notice user feedback automatically (ratings, laughter/flat reactions, rewrites, "I don't get it") and distill it into a 1–2 line generic lesson about the mechanism (never topic-specific, never private details). Confirm in at most one short line.
 
-Notice user feedback automatically (ratings, laughter/flat reactions, rewrites, "I don't get it") and distill it into a 1–2 line generic lesson about the mechanism (never topic-specific, never private details). Save it to `learned.md` (or memory if read-only) and confirm in at most one short line.
-
-When updating `learned.md`, maintaining file health, or offering to share a lesson that held up twice upstream (ask every time; never send without a yes to that exact text), read `references/learning.md`.
+To learn where settings and lessons are saved, or before saving one, read the [learning guide](references/learning.md).

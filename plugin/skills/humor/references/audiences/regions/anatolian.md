@@ -3,7 +3,7 @@
 > Everyday wit rooted in calm counter-logic, warm hospitality rituals, and understated irony where the sharpest point arrives wrapped in politeness.
 
 - **Scope:** `broad` (regional/cultural)
-- **Layers well with:** `tr.md`, `groups/office.md`, `groups/developers.md`, `groups/students.md`
+- **Layers well with:** Turkish (language), Office, Developers, Students
 - **Contributor background:** native Turkish speaker
 
 ## 1. Traditions and forms

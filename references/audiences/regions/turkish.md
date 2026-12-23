@@ -3,7 +3,7 @@
 > Everyday urban Turkish humor blends dry deadpan realism, playful escalation of petty daily frustrations, and calm folk-logic reversals against pompous authority.
 
 - **Scope:** `broad` (regional/cultural)
-- **Layers well with:** `tr.md`, `regions/anatolian.md`, `groups/office.md`, `groups/developers.md`
+- **Layers well with:** Turkish (language), Anatolian, Office, Developers
 - **Contributor background:** close familiarity with Turkish humor traditions and modern everyday comedy conventions
 
 ## 1. Traditions and forms

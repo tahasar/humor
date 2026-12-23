@@ -3,7 +3,7 @@
 > Polite-surface corporate irony built on calendar Tetris, buzzword translation, and the gap between slide decks and actual work.
 
 - **Scope:** `group` (workplace / white-collar, language-agnostic)
-- **Layers well with:** `en.md`, `tr.md`, `groups/developers.md`, `regions/british.md`, `regions/anatolian.md`
+- **Layers well with:** English (language), Turkish (language), Developers, British, Anatolian
 - **Contributor background:** office and remote-team experience
 
 ## 1. Traditions and forms

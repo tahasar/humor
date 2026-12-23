@@ -3,7 +3,7 @@
 > Dry, systems-minded humor built on legacy code archaeology, optimistic estimates, and the gap between clean diagrams and production reality.
 
 - **Scope:** `group` (profession / community, language-agnostic)
-- **Layers well with:** `en.md`, `tr.md`, `groups/office.md`, `regions/british.md`, `regions/anatolian.md`
+- **Layers well with:** English (language), Turkish (language), Office, British, Anatolian
 - **Contributor background:** software developer
 
 ## 1. Traditions and forms
@@ -40,5 +40,5 @@
 ## 6. Original examples
 
 - "We spent six weeks migrating to microservices so that a single bug could enjoy the full benefits of distributed networking." *(Bathos + register transfer)*
-- "Found a `// temporary hack, delete after Q2` comment in the payments service. Checked `git blame`. It's old enough to start kindergarten." *(Delayed reveal + concrete detail)*
+- "Found a `// temporary hack, delete after Q2` comment in the payments service. Checked the commit date. It's old enough to start kindergarten." *(Delayed reveal + concrete detail)*
 - "Good news: the migration script ran in 40 milliseconds. Less good news: it was pointed at the table we liked." *(Deadpan understatement + reversal)*

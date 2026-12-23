@@ -26,13 +26,18 @@ const VALIDATE_ONLY = process.argv.includes("--validate-only");
 
 const FILE_MAPPINGS = [
   ["SKILL.md", path.join(SKILL_DST, "SKILL.md")],
-  ["learned.template.md", path.join(SKILL_DST, "learned.template.md")],
   ["LICENSE", path.join(PLUGIN_DIR, "LICENSE")],
 ];
 
 const DIR_MAPPINGS = [
   ["references", path.join(SKILL_DST, "references")],
 ];
+
+// Files here replace the root version inside plugin/ (see plugin-overrides/README.md).
+const OVERRIDES_DIR = path.join(ROOT, "plugin-overrides");
+
+// Contributor docs that the installed skill never reads.
+const NOT_SHIPPED = new Set(["README.md", "_template.md"]);
 
 function walkFiles(dir, base = dir) {
   const results = [];
@@ -78,7 +83,12 @@ function syncOrCheck() {
   // 2. Directory mappings (mirror + prune stale files)
   for (const [srcDirRel, dstDirAbs] of DIR_MAPPINGS) {
     const srcDirAbs = path.join(ROOT, srcDirRel);
-    const srcFiles = walkFiles(srcDirAbs);
+    const srcFiles = walkFiles(srcDirAbs)
+      .filter((f) => !NOT_SHIPPED.has(path.basename(f.rel)))
+      .map((f) => {
+        const override = path.join(OVERRIDES_DIR, srcDirRel, f.rel);
+        return fs.existsSync(override) ? { ...f, full: override } : f;
+      });
     const expectedRels = new Set(srcFiles.map((f) => f.rel));
 
     for (const f of srcFiles) {
@@ -112,6 +122,25 @@ function syncOrCheck() {
   }
 
   return diffs;
+}
+
+// The Claude directory refuses any text update while the plugin holds text like this.
+// Our reading of the refusal message for v1.1.0, not an official list.
+const REFUSED_TEXT = [
+  ["code block", /```|~~~/],
+  ["web address", /https?:\/\/|\bwww\./i],
+  ["bare file name or address", /\b[\w-]+\.(?:md|json|js|ts|sh|py|yml|yaml|txt|env|com|org|net|io|ai|dev)\b/i],
+  ["variable", /\$\{|\$[A-Z_]{2,}/],
+  ["command", /\b(?:npm|npx|pnpm|yarn|pip|uvx|brew|curl|wget|sudo|git (?:clone|pull|push|blame)|gh (?:issue|pr|api))\b/i],
+  ["command option", /(?:^|\s)--[a-z][\w-]+/im],
+  ["character code", /&#?\w+;/],
+  ["hook name", /\b(?:SessionStart|PreToolUse|PostToolUse|UserPromptSubmit)\b/],
+];
+
+function findRefusedText(text) {
+  // Plain relative links such as [guide](references/guide.md) are accepted.
+  const body = text.replace(/\]\((?!\w+:)[\w./-]+\)/g, "]");
+  return REFUSED_TEXT.filter(([, re]) => re.test(body)).map(([name, re]) => `${name} ('${body.match(re)[0].trim()}')`);
 }
 
 function pruneEmptyDirs(dir) {
@@ -217,6 +246,11 @@ function validatePluginBundle() {
     check(allowedExt.has(ext), `File type '${ext}' not allowed inside plugin/: ${f.rel}`);
     const content = fs.readFileSync(f.full, "utf8");
     check(!content.startsWith("#!"), `Executable shebang forbidden inside plugin/: ${f.rel}`);
+    if (ext === ".md") {
+      for (const hit of findRefusedText(content)) {
+        errors.push(`Text the Claude directory refuses in updates: ${f.rel}: ${hit}`);
+      }
+    }
     if (ext === ".svg") {
       check(!/<style\b/i.test(content) && !/\bstyle\s*=/i.test(content), `SVG with CSS forbidden inside plugin/: ${f.rel}`);
     }
@@ -225,7 +259,7 @@ function validatePluginBundle() {
   return errors;
 }
 
-const SHIPPED_PATHS = ["SKILL.md", "learned.template.md", "LICENSE", "references", "plugin"];
+const SHIPPED_PATHS = ["SKILL.md", "LICENSE", "references", "plugin-overrides", "plugin"];
 const MANIFEST_REL = "plugin/.claude-plugin/plugin.json";
 
 // Installed plugins stay on their cached copy until the version string changes.
