@@ -184,17 +184,17 @@ In Claude Code you can also call it by name: `/humor`.
 
 ### 🎚️ Settings
 
-Change these in plain words ("dark humor on", "be more playful", "send lessons without asking"). The skill saves them in `learned.md`.
+Change these in plain words ("dark humor on", "be more playful", "stop asking to share lessons"). The skill saves them in `learned.md`, which survives plugin updates.
 
 | Setting | Options | Default |
 |---|---|---|
 | Dark humor | `off` · `mild` · `on` | `off` |
 | Style | `dry` · `playful` · `absurd` | `dry` |
-| Auto-send lessons | `ask` · `yes` · `no` | `ask` |
+| Share lessons | `ask` · `no` | `ask` |
 
 Even with dark humor `on`, the skill never jokes about suicide, abuse, real private people or someone grieving right now.
 
-**Privacy:** Nothing is ever sent to GitHub without your explicit approval, and names, private details or your own jokes are never included.
+**Privacy:** The skill asks before every single lesson it shares, and there is no automatic mode. A shared lesson becomes a public GitHub issue under your account. Names, private details and your own jokes are never included. See [`PRIVACY.md`](PRIVACY.md).
 
 <br>
 
@@ -232,7 +232,7 @@ git clone https://github.com/tahasar/humor .claude/skills/humor
 <details>
 <summary><b>Claude apps</b></summary>
 
-Download the repo as a ZIP and add it as a skill in your settings.
+Download [`humor.zip`](https://github.com/tahasar/humor/releases/latest/download/humor.zip) and add it as a skill in your settings. Don't use GitHub's **Download ZIP** button: its folder is named `humor-main`, which doesn't match the skill's name.
 </details>
 
 <details>
@@ -361,7 +361,7 @@ Read the full rules and layering guide in [`references/audiences/README.md`](ref
 | [`plugin/`](plugin/) | Clean Claude Directory plugin bundle ([`plugin.json`](plugin/.claude-plugin/plugin.json), static [`icon.svg`](plugin/assets/icon.svg), auto-synced skill) |
 | [`scripts/`](scripts/) | Zero-dependency plugin sync & compliance validator ([`sync-plugin.mjs`](scripts/sync-plugin.mjs)) |
 | [`evals/`](evals/) | Reproducible blind A/B benchmark prompts ([`cases.json`](evals/cases.json)) and 10-point [`rubric.md`](evals/rubric.md) |
-| [`.github/`](.github/) | Auto-sync workflow, PR checklist, Discussions link, and issue forms |
+| [`.github/`](.github/) | Auto-sync and release workflows, PR checklist, Discussions link, and issue forms |
 | [`learned.template.md`](learned.template.md) | Starting point for `learned.md`, where the skill saves lessons and settings |
 | [`assets/`](assets/) | Animated cover, How it works diagram and blind A/B evals scorecard |
 | [`references/patterns.md`](references/patterns.md) | Comic forms and reusable joke shapes (loaded on demand) |
@@ -369,6 +369,7 @@ Read the full rules and layering guide in [`references/audiences/README.md`](ref
 | [`references/learning.md`](references/learning.md) | Feedback storage and opt-in upstream lesson workflow (loaded on demand) |
 | [`references/locales/`](references/locales/) | Language packs: [`en`](references/locales/en.md), [`tr`](references/locales/tr.md), [`_template`](references/locales/_template.md) |
 | [`references/audiences/`](references/audiences/) | Composable audience packs: [`regions/`](references/audiences/regions/), [`groups/`](references/audiences/groups/), [`README`](references/audiences/README.md), [`_template`](references/audiences/_template.md) |
+| [`PRIVACY.md`](PRIVACY.md) | What the skill stores, where, and when anything leaves your device |
 | [`LICENSE`](LICENSE) | MIT license |
 
 <br>

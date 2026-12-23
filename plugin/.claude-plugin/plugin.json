@@ -1,7 +1,7 @@
 {
   "name": "humor",
   "displayName": "Humor",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Teach Claude when to joke, how jokes work, and how to write them well — 21 mechanisms, guardrails, and composable language & audience packs.",
   "author": {
     "name": "Taha Asar",
@@ -12,6 +12,7 @@
   "license": "MIT",
   "icon": "./assets/icon.svg",
   "documentationUrl": "https://github.com/tahasar/humor#readme",
+  "privacyPolicyUrl": "https://github.com/tahasar/humor/blob/main/PRIVACY.md",
   "supportUrl": "https://github.com/tahasar/humor/discussions",
   "keywords": [
     "humor",

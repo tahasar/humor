@@ -38,7 +38,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 2 # the PR merge commit and its base
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -48,6 +48,10 @@ jobs:
       - name: Validate plugin bundle (PR)
         if: github.event_name == 'pull_request'
         run: node scripts/sync-plugin.mjs --validate-only
+
+      - name: Warn if the version was not raised (PR)
+        if: github.event_name == 'pull_request'
+        run: node scripts/sync-plugin.mjs --warn-version HEAD^1
 
       - name: Sync plugin bundle from root
         if: github.event_name != 'pull_request'
