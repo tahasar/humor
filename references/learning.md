@@ -20,9 +20,7 @@ Keep each lesson to one or two lines, generic and reusable. Never include names,
 
 ## 3. Save it (first option that works)
 
-1. Append it to `learned.md` under a dated heading, at the location given in `SKILL.md` section 8. If it does not exist yet:
-   - Plugin install: versions before 1.1.0 kept it inside the skill folder. Look for `learned.md` next to `SKILL.md` and in the same place under sibling version folders of the plugin, and copy the newest one over.
-   - Otherwise create it from `learned.template.md`.
+1. Append it to `learned.md`, the learned-lessons file next to `SKILL.md`, under a dated heading. Settings go at the top of the same file. If it does not exist yet, create it from `learned.template.md`.
 2. If the folder is read-only (e.g. claude.ai), save it to persistent memory, in the user's own words where possible.
 3. If neither is available, apply it for the rest of the conversation and say once that it won't be remembered next time.
 

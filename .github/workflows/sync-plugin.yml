@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - "SKILL.md"
-      - "learned.template.md"
+      - "plugin-overrides/**"
       - "LICENSE"
       - "references/**"
       - "plugin/**"
@@ -15,7 +15,7 @@ on:
   pull_request:
     paths:
       - "SKILL.md"
-      - "learned.template.md"
+      - "plugin-overrides/**"
       - "LICENSE"
       - "references/**"
       - "plugin/**"

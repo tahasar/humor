@@ -184,7 +184,9 @@ In Claude Code you can also call it by name: `/humor`.
 
 ### 🎚️ Settings
 
-Change these in plain words ("dark humor on", "be more playful", "stop asking to share lessons"). The skill saves them in `learned.md`, which survives plugin updates.
+Change these in plain words ("dark humor on", "be more playful", "stop asking to share lessons"). The skill saves them in `learned.md`.
+
+> **Claude plugin:** the plugin version keeps no lessons file and has no lesson sharing. Settings last for the conversation unless you ask Claude to remember them. Use the skill install if you want lessons saved to a file.
 
 | Setting | Options | Default |
 |---|---|---|
@@ -363,6 +365,7 @@ Read the full rules and layering guide in [`references/audiences/README.md`](ref
 | [`evals/`](evals/) | Reproducible blind A/B benchmark prompts ([`cases.json`](evals/cases.json)) and 10-point [`rubric.md`](evals/rubric.md) |
 | [`.github/`](.github/) | Auto-sync and release workflows, PR checklist, Discussions link, and issue forms |
 | [`learned.template.md`](learned.template.md) | Starting point for `learned.md`, where the skill saves lessons and settings |
+| [`plugin-overrides/`](plugin-overrides/) | Files that replace the root version inside the Claude plugin |
 | [`assets/`](assets/) | Animated cover, How it works diagram and blind A/B evals scorecard |
 | [`references/patterns.md`](references/patterns.md) | Comic forms and reusable joke shapes (loaded on demand) |
 | [`references/dark-humor.md`](references/dark-humor.md) | Distance levers and dark-humor shapes (loaded only when `mild`/`on`) |

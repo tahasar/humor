@@ -3,7 +3,7 @@
 > Stoic gallows humor, calm fatalism, and razor-dry absurdity born from watching grand systems collide with everyday reality.
 
 - **Scope:** `broad` (regional/cultural)
-- **Layers well with:** `groups/office.md`, `groups/developers.md` (and `ru.md` when added)
+- **Layers well with:** Office, Developers (and a Russian language pack when added)
 - **Contributor background:** close familiarity with Russian literary and everyday comic traditions
 
 ## 1. Traditions and forms
@@ -16,7 +16,7 @@
 
 - Calm, unsentimental, deeply ironic. No fake cheerfulness, no motivational wrap-up.
 - Darkness works through **wit and structure**, not shock: the laugh comes from recognizing an absurd truth everyone lives with quietly.
-- Respect `Dark humor:` settings in `SKILL.md` — even with `off` or `mild`, stoic everyday fatalism works cleanly without crossing into grim topics.
+- Respect `Dark humor:` settings in the core skill — even with `off` or `mild`, stoic everyday fatalism works cleanly without crossing into grim topics.
 
 ## 3. Shared stage (favorite themes)
 

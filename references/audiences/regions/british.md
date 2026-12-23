@@ -3,7 +3,7 @@
 > Bone-dry understatement, relentless self-deprecation, and weaponized politeness where a disaster is downgraded to a mild inconvenience.
 
 - **Scope:** `broad` (regional/cultural)
-- **Layers well with:** `en.md`, `groups/office.md`, `groups/developers.md`
+- **Layers well with:** English (language), Office, Developers
 - **Contributor background:** close familiarity with British comedy, writing, and everyday register
 
 ## 1. Traditions and forms
