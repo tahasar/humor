@@ -31,4 +31,4 @@ This plugin ships Markdown instructions, reference guides, and a static SVG icon
 
 Settings and joke feedback apply to the current conversation. The plugin keeps no file of its own and never posts anything anywhere. Claude remembers a setting or lesson for next time only when you ask it to, using Claude's own memory feature where you have it.
 
-The privacy policy is linked in the plugin's manifest.
+The full privacy policy is in the plugin's GitHub repository.
