@@ -137,6 +137,25 @@ const REFUSED_TEXT = [
   ["hook name", /\b(?:SessionStart|PreToolUse|PostToolUse|UserPromptSubmit)\b/],
 ];
 
+// The directory also refuses any address the live version lacks, and file names such as
+// turkish.md count, because .md is a web domain. Names here are all in the live v1.0.0.
+// Extend this list only with names that a published version already contains.
+const LIVE_ADDRESSES = new Set([
+  "dark-humor.md",
+  "learning.md",
+  "patterns.md",
+  "https://github.com/tahasar",
+  "https://github.com/tahasar/humor",
+  "https://github.com/tahasar/humor#readme",
+  "https://github.com/tahasar/humor/discussions",
+]);
+
+function findNewAddresses(text) {
+  const urls = text.match(/https?:\/\/[^\s")>`]+/g) ?? [];
+  const names = text.replace(/https?:\/\/[^\s")>`]+/g, "").match(/[\w-]+(?:\.[a-z][\w-]+)+/gi) ?? [];
+  return [...new Set([...urls, ...names])].filter((a) => !LIVE_ADDRESSES.has(a) && a !== "icon.svg");
+}
+
 function findRefusedText(text) {
   // Plain relative links such as [guide](references/guide.md) are accepted.
   const body = text.replace(/\]\((?!\w+:)[\w./-]+\)/g, "]");
@@ -246,6 +265,11 @@ function validatePluginBundle() {
     check(allowedExt.has(ext), `File type '${ext}' not allowed inside plugin/: ${f.rel}`);
     const content = fs.readFileSync(f.full, "utf8");
     check(!content.startsWith("#!"), `Executable shebang forbidden inside plugin/: ${f.rel}`);
+    if (ext === ".md" || base === "plugin.json") {
+      for (const address of findNewAddresses(content)) {
+        errors.push(`Address the live plugin doesn't have: ${f.rel}: ${address}`);
+      }
+    }
     if (ext === ".md") {
       for (const hit of findRefusedText(content)) {
         errors.push(`Text the Claude directory refuses in updates: ${f.rel}: ${hit}`);

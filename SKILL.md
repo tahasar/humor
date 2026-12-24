@@ -136,10 +136,10 @@ Before translating or adapting any joke:
 
 Load the language pack in `references/locales/` for the language you write in (if one exists). When writing for a specific audience, layer **1–2 (at most 3)** audience packs from `references/audiences/` (`regions/` and/or `groups/`) — broad + narrow or intersecting lenses (narrow overrides broad on conflicts). Use them to match insider style, never to joke *about* a group.
 
-Available packs:
-- Languages: [English](references/locales/en.md), [Turkish](references/locales/tr.md)
-- Regions: [Anatolian](references/audiences/regions/anatolian.md), [British](references/audiences/regions/british.md), [Russian](references/audiences/regions/russian.md), [Turkish](references/audiences/regions/turkish.md)
-- Groups: [Developers](references/audiences/groups/developers.md), [Office](references/audiences/groups/office.md)
+Available packs (each file is named after its pack in lowercase; the language files use the language code, `en` or `tr`):
+- Languages, in `references/locales/`: English, Turkish
+- Regions, in `references/audiences/regions/`: Anatolian, British, Russian, Turkish
+- Groups, in `references/audiences/groups/`: Developers, Office
 
 Diagnosing misses: **pure pun** → drop for global audiences; **missing cultural knowledge** → add one setup line or caption; **tone/register irony** → shorten the quote or make the irony plain in one narrator line. Test: translate + add one line of context; if it works, the gap was cultural, otherwise linguistic.
 
